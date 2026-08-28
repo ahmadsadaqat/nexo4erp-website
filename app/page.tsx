@@ -35,7 +35,11 @@ export default function HomePage() {
       />
       <Packages />
       <About />
-      <Blog blogs={BLOG_POSTS} onReadMore={() => {}} onSeeAll={() => {}} />
+      <Blog
+        blogs={BLOG_POSTS}
+        onReadMore={(post) => router.push(`/blog/${post.id}`)}
+        onSeeAll={() => router.push('/blog')}
+      />
       <FAQ />
       <Contact />
     </main>

@@ -33,6 +33,7 @@ const Integrations = () => {
                     alt={app.name}
                     width={100}
                     height={30}
+                    unoptimized
                     style={{ width: 'auto', height: 'auto' }}
                     className='w-auto h-8 object-contain transition-all duration-300'
                   />
