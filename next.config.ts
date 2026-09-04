@@ -5,7 +5,12 @@ const nextConfig: NextConfig = {
     return [
       {
         source: '/blog/1',
-        destination: '/blog/erpnext-vs-odoo-pakistan-guide',
+        destination: '/blog/erpnext-vs-odoo-pakistan',
+        permanent: true,
+      },
+      {
+        source: '/blog/erpnext-vs-odoo-pakistan-guide',
+        destination: '/blog/erpnext-vs-odoo-pakistan',
         permanent: true,
       },
       {

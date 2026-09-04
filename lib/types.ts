@@ -76,14 +76,40 @@ export interface FAQItem {
   answer: string
 }
 
+export interface BlogTable {
+  headers: string[]
+  rows: string[][]
+}
+
+export interface BlogCallout {
+  type?: 'tip' | 'warning' | 'info' | 'success'
+  title?: string
+  text: string
+}
+
+export interface BlogSection {
+  heading?: string
+  paragraphs?: string[]
+  list?: string[]
+  callout?: BlogCallout
+  table?: BlogTable
+  image?: string
+  imageCaption?: string
+}
+
 export interface BlogPost {
   id: string
   title: string
+  subtitle?: string
   excerpt: string
   content: string
+  sections?: BlogSection[]
   date: string
   author: string
+  authorRole?: string
   image: string
   category: string
   readTime: string
+  tags?: string[]
+  faqs?: FAQItem[]
 }

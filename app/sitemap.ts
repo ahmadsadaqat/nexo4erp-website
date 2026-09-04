@@ -18,8 +18,6 @@ const staticRoutes = [
   '/terms',
   '/testimonials',
   '/fbr-erp',
-  '/blog/erpnext-vs-odoo-pakistan',
-  '/blog/why-erp-implementations-fail-pakistan',
 ]
 
 export default function sitemap(): MetadataRoute.Sitemap {

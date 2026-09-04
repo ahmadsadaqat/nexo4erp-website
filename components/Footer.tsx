@@ -131,14 +131,6 @@ const Footer: React.FC = () => {
               </li>
               <li>
                 <Link
-                  href='/blog/erpnext-vs-odoo-pakistan'
-                  className='hover:text-primary-400 transition-colors'
-                >
-                  ERPNext vs Odoo in Pakistan
-                </Link>
-              </li>
-              <li>
-                <Link
                   href='/testimonials'
                   className='hover:text-primary-400 transition-colors'
                 >
