@@ -68,10 +68,10 @@ const Footer: React.FC = () => {
               </li>
               <li>
                 <Link
-                  href='/services/odoo'
+                  href='/services/business-solutions'
                   className='hover:text-primary-400 transition-colors'
                 >
-                  Odoo
+                  Business Solutions
                 </Link>
               </li>
               <li>
@@ -80,6 +80,30 @@ const Footer: React.FC = () => {
                   className='hover:text-primary-400 transition-colors'
                 >
                   FBR ERP Integration
+                </Link>
+              </li>
+              <li>
+                <Link
+                  href='/services/custom-erp-software'
+                  className='hover:text-primary-400 transition-colors'
+                >
+                  Custom ERP Software
+                </Link>
+              </li>
+              <li>
+                <Link
+                  href='/services/mobile-apps'
+                  className='hover:text-primary-400 transition-colors'
+                >
+                  Mobile Apps
+                </Link>
+              </li>
+              <li>
+                <Link
+                  href='/services/erp-consulting'
+                  className='hover:text-primary-400 transition-colors'
+                >
+                  ERP Consulting
                 </Link>
               </li>
               <li>

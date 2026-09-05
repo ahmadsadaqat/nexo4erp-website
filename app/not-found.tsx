@@ -51,7 +51,7 @@ export default function NotFound() {
           <div className='flex flex-wrap gap-3 justify-center'>
             {[
               { label: 'ERPNext Services', href: '/services/erpnext-pakistan' },
-              { label: 'Odoo Services', href: '/services/odoo' },
+              { label: 'Business Solutions', href: '/services/business-solutions' },
               { label: 'Industries', href: '/industries' },
               { label: 'Pricing', href: '/pricing' },
               { label: 'Contact Us', href: '/contact' },

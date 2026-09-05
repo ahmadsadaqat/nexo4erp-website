@@ -166,22 +166,29 @@ export const SOLUTIONS_CONTENT = [
     id: 'erpnext-implementation',
     title: 'Fresh ERPNext Implementation',
     description:
-      'From initial scoping to go-live, we implement ERPNext (via our nexoERP platform) tailored to your industry \u2014 manufacturing, retail, NGO, healthcare, logistics, or professional services.',
+      'From initial scoping to go-live, we implement ERPNext (via our nexoERP platform) tailored to your industry — manufacturing, retail, NGO, healthcare, logistics, or professional services.',
     icon: Database,
   },
   {
-    id: 'odoo-implementation',
-    title: 'Odoo Implementation',
+    id: 'business-solutions',
+    title: 'Business Solutions & FBR Integration',
     description:
-      'Full Odoo ERP deployment for Pakistani businesses. We configure accounting, inventory, CRM, HR, and manufacturing modules to match your exact workflows.',
+      'End-to-end enterprise business solutions with real-time PRAL digital invoicing, automated tax withholding, sales tax ledgers, and streamlined financial workflows.',
     icon: Globe,
   },
   {
-    id: 'customization',
-    title: 'Customization & Module Development',
+    id: 'custom-erp-software',
+    title: 'Custom ERP Software',
     description:
-      'Our Frappe framework developers build custom doctypes, reports, workflows, and integrations \u2014 so your ERP works exactly the way your team works.',
+      'Our Frappe framework developers build bespoke doctypes, reports, custom workflows, and deep API integrations tailored to your proprietary operations.',
     icon: Code,
+  },
+  {
+    id: 'mobile-apps',
+    title: 'Mobile Apps & Field Automation',
+    description:
+      'Dedicated iOS & Android mobile ERP apps with 100% offline-first order booking, warehouse barcode scanning, and executive approval dashboards.',
+    icon: Smartphone,
   },
   {
     id: 'migration',
@@ -191,17 +198,10 @@ export const SOLUTIONS_CONTENT = [
     icon: ArrowLeftRight,
   },
   {
-    id: 'training',
-    title: 'Training & Onboarding',
+    id: 'erp-consulting',
+    title: 'ERP Consulting & Ongoing Support',
     description:
-      'Structured training programs for end users, department heads, and system administrators \u2014 delivered in Urdu or English across Pakistan.',
-    icon: BookOpen,
-  },
-  {
-    id: 'support',
-    title: 'Ongoing Support & Maintenance',
-    description:
-      'Post go-live, we\u2019re still here. Monthly support retainers, bug fixes, system updates, new module rollouts, and performance reviews.',
+      'Independent feasibility audits, business process re-engineering, Urdu/English team training, go-live hypercare, and SLA-backed monthly maintenance.',
     icon: Shield,
   },
 ]

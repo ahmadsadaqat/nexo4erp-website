@@ -43,8 +43,11 @@ const Navbar: React.FC = () => {
 
   const serviceLinks = [
     { name: 'ERPNext', href: '/services/erpnext-pakistan' },
-    { name: 'Odoo', href: '/services/odoo' },
+    { name: 'Business Solutions', href: '/services/business-solutions' },
     { name: 'FBR Integration', href: '/fbr-erp' },
+    { name: 'Custom ERP Software', href: '/services/custom-erp-software' },
+    { name: 'Mobile Apps', href: '/services/mobile-apps' },
+    { name: 'ERP Consulting', href: '/services/erp-consulting' },
   ]
 
   const navLinks = [
@@ -104,7 +107,7 @@ const Navbar: React.FC = () => {
               aria-haspopup='true'
               aria-expanded='false'
               className={`font-bold text-[12px] uppercase tracking-widest transition-colors duration-150 hover:text-primary-600 inline-flex items-center gap-1 ${
-                pathname.startsWith('/services')
+                pathname.startsWith('/services') || pathname === '/fbr-erp'
                   ? 'text-primary-600 dark:text-primary-400'
                   : 'text-gray-900 dark:text-gray-100'
               }`}
@@ -112,7 +115,7 @@ const Navbar: React.FC = () => {
               {t.solutions}
               <ChevronDown className='h-3.5 w-3.5 transition-transform group-hover:rotate-180' />
             </button>
-            <div className='invisible opacity-0 group-hover:visible group-hover:opacity-100 group-focus-within:visible group-focus-within:opacity-100 absolute left-1/2 top-full mt-4 w-56 -translate-x-1/2 rounded-2xl border border-gray-200/70 dark:border-zinc-800 bg-white/95 dark:bg-zinc-900/95 p-2 shadow-xl backdrop-blur-xl transition-all'>
+            <div className='invisible opacity-0 group-hover:visible group-hover:opacity-100 group-focus-within:visible group-focus-within:opacity-100 absolute left-1/2 top-full mt-4 w-64 -translate-x-1/2 rounded-2xl border border-gray-200/70 dark:border-zinc-800 bg-white/95 dark:bg-zinc-900/95 p-2 shadow-xl backdrop-blur-xl transition-all'>
               {serviceLinks.map((service) => (
                 <Link
                   key={service.href}
