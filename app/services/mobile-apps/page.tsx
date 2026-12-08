@@ -31,7 +31,7 @@ const serviceSchema = {
   name: 'Mobile ERP Apps & Field Applications in Pakistan',
   provider: {
     '@type': 'Organization',
-    name: 'NEXO ERP',
+    name: 'NEXO 4 ERP',
   },
   areaServed: 'Pakistan',
   serviceType: 'Mobile ERP app development, field sales automation, warehouse barcode scanning, and delivery apps',
@@ -73,7 +73,7 @@ const faqSchema = {
 }
 
 export const metadata: Metadata = {
-  title: 'Mobile ERP Apps & Field Applications in Pakistan | NEXO ERP',
+  title: 'Mobile ERP Apps & Field Applications in Pakistan | NEXO 4 ERP',
   description:
     'Dedicated iOS & Android mobile ERP apps for field sales, warehouse barcode scanning, van sales, and executive approvals. 100% offline-ready with instant ERP sync.',
   alternates: {
@@ -81,9 +81,9 @@ export const metadata: Metadata = {
   },
   openGraph: {
     type: 'website',
-    siteName: 'NEXO ERP',
+    siteName: 'NEXO 4 ERP',
     images: [{ url: '/og-image.png' }],
-    title: 'Mobile ERP Apps & Field Applications in Pakistan | NEXO ERP',
+    title: 'Mobile ERP Apps & Field Applications in Pakistan | NEXO 4 ERP',
     description:
       'Dedicated iOS & Android mobile ERP apps for field sales, warehouse barcode scanning, van sales, and executive approvals. 100% offline-ready with instant ERP sync.',
     url: 'https://www.nexo4erp.com/services/mobile-apps',

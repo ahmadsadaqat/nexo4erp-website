@@ -1,6 +1,7 @@
 'use client'
 
 import React, { useEffect, useRef, useState } from 'react';
+import Link from 'next/link';
 import { Target, Lightbulb, CheckCircle2, Layers, Zap, Settings, Globe, HeartHandshake, ArrowUpRight, TrendingUp, Users, Cloud, Rocket } from 'lucide-react';
 import ScrollReveal from '@/components/ScrollReveal';
 import { TRANSLATIONS } from '@/lib/constants';
@@ -39,11 +40,6 @@ const About = () => {
     }
   };
 
-  const openModal = (e: React.MouseEvent) => {
-    e.preventDefault();
-    window.dispatchEvent(new Event('open-contact-modal'));
-  };
-
   return (
     <section id="about" className="py-24 bg-white/60 dark:bg-black/60 backdrop-blur-sm overflow-hidden border-t border-transparent dark:border-zinc-900">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -55,7 +51,7 @@ const About = () => {
              <h3 className="text-3xl md:text-4xl font-bold text-gray-900 dark:text-white mb-6">{t.aboutHeader}</h3>
              <div className="text-lg text-gray-600 dark:text-gray-300 space-y-4 leading-relaxed text-left md:text-center">
                <p>
-                 At NEXO ERP, we believe that technology should empower businesses, not complicate them. Founded with the vision of creating a truly integrated and user-friendly ERP platform, NEXO ERP helps organizations gain Zero Chaos – Maximum Control over their operations.
+                 At NEXO 4 ERP, we believe that technology should empower businesses, not complicate them. Founded with the vision of creating a truly integrated and user-friendly ERP platform, NEXO 4 ERP helps organizations gain Zero Chaos – Maximum Control over their operations.
                </p>
                <p>
                  Our platform combines powerful automation, real-time analytics, and seamless module integration to streamline your core business functions — from finance and inventory to sales, procurement, and beyond.
@@ -118,7 +114,7 @@ const About = () => {
                      </div>
                      <div className="flex-1 order-2 md:order-3">
                          <h5 className="text-xl font-bold text-gray-900 dark:text-white">Oct 2025: The Pivot</h5>
-                         <p className="text-gray-600 dark:text-gray-400 mt-2">Transitioned to a SaaS model, launching the core NEXO ERP cloud platform, bringing ERP to businesses anywhere, anytime.</p>
+                         <p className="text-gray-600 dark:text-gray-400 mt-2">Transitioned to a SaaS model, launching the core NEXO 4 ERP cloud platform, bringing ERP to businesses anywhere, anytime.</p>
                      </div>
                  </div>
                   {/* Nov 2025: Full-Suite Launch */}
@@ -176,7 +172,7 @@ const About = () => {
         {/* Why Choose Nexo4 */}
         <div className="mb-20">
             <ScrollReveal>
-              <h3 className="text-2xl font-bold text-gray-900 dark:text-white mb-10 text-center">Why Choose NEXO ERP?</h3>
+              <h3 className="text-2xl font-bold text-gray-900 dark:text-white mb-10 text-center">Why Choose NEXO 4 ERP?</h3>
             </ScrollReveal>
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
                 {[
@@ -245,17 +241,16 @@ const About = () => {
 
                <h3 className="text-2xl md:text-3xl font-bold text-white mb-4 relative z-10">Built for clarity, designed for growth.</h3>
                <p className="text-primary-100 dark:text-gray-300 mb-8 max-w-2xl mx-auto relative z-10 text-lg">
-                  Whether you are replacing spreadsheets or upgrading from outdated systems, NEXO ERP gives you the control, visibility, and scalability you need to operate with confidence.
+                  Whether you are replacing spreadsheets or upgrading from outdated systems, NEXO 4 ERP gives you the control, visibility, and scalability you need to operate with confidence.
                </p>
                
                <div className="flex flex-col sm:flex-row gap-4 justify-center relative z-10">
-                   <a 
-                    href="#" 
-                    onClick={openModal}
+                   <Link
+                    href="/contact"
                     className="px-8 py-3 bg-white text-primary-700 font-bold rounded-xl shadow-xl hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-1 hover:bg-gray-50 cursor-pointer"
                    >
                        Talk to an Expert
-                   </a>
+                   </Link>
                    <a 
                     href="#features" 
                     onClick={(e) => handleScroll(e, '#features')}

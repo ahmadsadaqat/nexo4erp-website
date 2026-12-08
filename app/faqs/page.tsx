@@ -63,7 +63,7 @@ export default function FAQsPage() {
               </span>
             </h1>
             <p className='text-xl text-gray-500 dark:text-gray-400 max-w-2xl mx-auto'>
-              Everything you need to know about NEXO ERP. Can&apos;t find the
+              Everything you need to know about NEXO 4 ERP. Can&apos;t find the
               answer?{' '}
               <Link
                 href='/contact'
@@ -132,14 +132,12 @@ export default function FAQsPage() {
             your business.
           </p>
           <div className='flex flex-col sm:flex-row gap-4 justify-center'>
-            <button
-              onClick={() =>
-                window.dispatchEvent(new Event('open-contact-modal'))
-              }
+            <Link
+              href='/contact'
               className='px-8 py-4 bg-zinc-950 text-white hover:bg-zinc-900 dark:bg-white dark:text-zinc-950 dark:hover:bg-zinc-100 font-bold rounded-xl shadow-xl dark:shadow-white/10 transition-all duration-300 hover:-translate-y-0.5'
             >
               Talk to an Expert
-            </button>
+            </Link>
             <Link
               href='/contact'
               className='px-8 py-4 bg-gray-100 dark:bg-zinc-800 text-gray-800 dark:text-white font-bold rounded-xl hover:bg-gray-200 dark:hover:bg-zinc-700 transition-all duration-300'

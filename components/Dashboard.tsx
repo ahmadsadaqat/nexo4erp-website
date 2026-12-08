@@ -22,7 +22,7 @@ const Dashboard = () => {
           <div className='p-6 mb-2'>
             <Image
               src='/nexoerp-white.svg'
-              alt='NEXO ERP Logo'
+              alt='NEXO 4 ERP Logo'
               width={100}
               height={32}
               style={{ width: 'auto', height: 'auto' }}
@@ -55,7 +55,7 @@ const Dashboard = () => {
               <ShoppingCart size={16} /> Selling
             </div>
             <div className='flex items-center gap-3 px-3 py-2 rounded hover:bg-white/5 cursor-pointer'>
-              <CreditCard size={16} /> NEXO POS
+              <CreditCard size={16} /> NEXO 4 ERP POS
             </div>
             <div className='flex items-center gap-3 px-3 py-2 rounded hover:bg-white/5 cursor-pointer'>
               <ShoppingCart size={16} /> Buying

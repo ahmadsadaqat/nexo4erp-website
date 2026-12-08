@@ -339,13 +339,13 @@ export default function ERPNextPakistanContent() {
         </div>
       </section>
 
-      {/* Why Choose NEXO ERP? & Industries */}
+      {/* Why Choose NEXO 4 ERP? & Industries */}
       <section className='py-24 bg-white dark:bg-black'>
         <div className='max-w-7xl mx-auto px-4 sm:px-6 lg:px-8'>
           <div className='grid grid-cols-1 lg:grid-cols-2 gap-16'>
             <div>
               <h2 className='text-3xl font-bold text-gray-900 dark:text-white mb-6'>
-                Why Choose NEXO ERP?
+                Why Choose NEXO 4 ERP?
               </h2>
               <p className='text-lg text-gray-600 dark:text-gray-400 mb-8'>
                 We are not just another IT agency. We are dedicated ERP
@@ -415,7 +415,7 @@ export default function ERPNextPakistanContent() {
           <div className='mb-16 max-w-5xl mx-auto'>
             <Image
               src='/NexoERP-software-implementation-process-workflow.webp'
-              alt='NexoERP Software Implementation Process Workflow'
+              alt='NEXO 4 ERP Software Implementation Process Workflow'
               width={1200}
               height={675}
               className='w-full h-auto rounded-2xl shadow-sm border border-gray-200 dark:border-zinc-800'

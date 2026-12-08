@@ -16,7 +16,7 @@ export default function WhatsAppButton() {
   const t = TRANSLATIONS.en
 
   const message =
-    'Hello, I would like to chat on WhatsApp about NEXO ERP services.'
+    'Hello, I would like to chat on WhatsApp about NEXO 4 ERP services.'
 
   const whatsappLink = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`
 

@@ -137,7 +137,7 @@ export function HeroSection() {
                       size='lg'
                       className='rounded-xl px-5 text-base bg-primary text-white hover:bg-primary/90'
                     >
-                      <Link href='contact'>
+                      <Link href='/contact'>
                         <span className='text-nowrap'>Book A Free Demo</span>
                         <ChevronRight className='ml-1 size-4' />
                       </Link>

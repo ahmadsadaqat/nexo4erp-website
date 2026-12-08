@@ -7,7 +7,6 @@ import { ThemeProvider } from '@/components/theme-provider'
 import { SpeedInsights } from '@vercel/speed-insights/next'
 import Navbar from '@/components/Navbar'
 import Footer from '@/components/Footer'
-import ContactModal from '@/components/ContactModal'
 import WhatsAppButton from '@/components/WhatsAppButton'
 import JsonLd from '@/components/JsonLd'
 import BackgroundParticles from '@/components/BackgroundParticles'
@@ -21,7 +20,7 @@ const inter = Inter({
 const organizationSchema = {
   '@context': 'https://schema.org',
   '@type': 'Organization',
-  name: 'NEXO ERP',
+  name: 'NEXO 4 ERP',
   url: 'https://www.nexo4erp.com',
   logo: 'https://www.nexo4erp.com/LOGO.png',
   sameAs: ['https://www.linkedin.com'],
@@ -30,7 +29,7 @@ const organizationSchema = {
 const localBusinessSchema = {
   '@context': 'https://schema.org',
   '@type': 'LocalBusiness',
-  name: 'NEXO ERP',
+  name: 'NEXO 4 ERP',
   url: 'https://www.nexo4erp.com',
   areaServed: ['Pakistan', 'Lahore', 'Karachi', 'Islamabad'],
   address: {
@@ -43,16 +42,16 @@ const localBusinessSchema = {
 
 export const metadata: Metadata = {
   metadataBase: new URL('https://www.nexo4erp.com'),
-  title: 'ERPNext & Odoo Implementation Services in Pakistan | NEXO ERP',
+  title: 'ERPNext & Odoo Implementation Services in Pakistan | NEXO 4 ERP',
   description:
-    'NEXO ERP delivers expert ERPNext & Odoo implementation, customization & support across Pakistan. Lahore-based team with extensive Frappe expertise.',
+    'NEXO 4 ERP delivers expert ERPNext & Odoo implementation, customization & support across Pakistan. Lahore-based team with extensive Frappe expertise.',
   keywords: [
     'ERPNext implementation Pakistan',
     'Odoo implementation Pakistan',
     'ERPNext Lahore',
     'Odoo Lahore',
     'Frappe ERPNext',
-    'nexoERP',
+    'NEXO 4 ERP',
     'ERP Pakistan',
     'ERPNext customization',
     'Odoo customization Pakistan',
@@ -64,9 +63,9 @@ export const metadata: Metadata = {
     'manufacturing ERP Pakistan',
     'retail ERP Pakistan',
   ],
-  authors: [{ name: 'NEXO ERP', url: 'https://www.nexo4erp.com' }],
-  creator: 'NEXO ERP',
-  publisher: 'NEXO ERP',
+  authors: [{ name: 'NEXO 4 ERP', url: 'https://www.nexo4erp.com' }],
+  creator: 'NEXO 4 ERP',
+  publisher: 'NEXO 4 ERP',
   formatDetection: {
     email: false,
     address: false,
@@ -75,8 +74,8 @@ export const metadata: Metadata = {
   openGraph: {
     type: 'website',
     url: 'https://www.nexo4erp.com',
-    siteName: 'NEXO ERP',
-    title: 'ERPNext & Odoo Implementation Services in Pakistan | NEXO ERP',
+    siteName: 'NEXO 4 ERP',
+    title: 'ERPNext & Odoo Implementation Services in Pakistan | NEXO 4 ERP',
     description:
       'Expert ERPNext & Odoo implementation, customization & support across Pakistan. Lahore-based team with extensive Frappe expertise. Free consultation.',
     images: [
@@ -84,14 +83,14 @@ export const metadata: Metadata = {
         url: '/og-image.png',
         width: 1200,
         height: 630,
-        alt: 'NEXO ERP — ERPNext & Odoo Implementation Services in Pakistan',
+        alt: 'NEXO 4 ERP — ERPNext & Odoo Implementation Services in Pakistan',
       },
     ],
     locale: 'en_US',
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'ERPNext & Odoo Implementation Services in Pakistan | NEXO ERP',
+    title: 'ERPNext & Odoo Implementation Services in Pakistan | NEXO 4 ERP',
     description:
       'Expert ERPNext & Odoo implementation for manufacturing, retail, healthcare & logistics businesses across Pakistan. Free consultation.',
     images: ['/og-image.png'],
@@ -155,7 +154,6 @@ export default function RootLayout({
           <JsonLd data={[organizationSchema, localBusinessSchema]} />
           <BackgroundParticles />
           <Navbar />
-          <ContactModal />
           <SpeedInsights />
           <WhatsAppButton />
           {children}

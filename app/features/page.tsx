@@ -119,14 +119,12 @@ export default function FeaturesPage() {
                   </li>
                 ))}
               </ul>
-              <button
-                onClick={() =>
-                  window.dispatchEvent(new Event('open-contact-modal'))
-                }
-                className='mt-10 px-8 py-3 bg-zinc-950 text-white hover:bg-zinc-900 dark:bg-white dark:text-zinc-950 dark:hover:bg-zinc-100 font-bold rounded-xl shadow-xl dark:shadow-white/10 transition-all duration-300 hover:-translate-y-0.5'
+              <Link
+                href='/contact'
+                className='inline-block mt-10 px-8 py-3 bg-zinc-950 text-white hover:bg-zinc-900 dark:bg-white dark:text-zinc-950 dark:hover:bg-zinc-100 font-bold rounded-xl shadow-xl dark:shadow-white/10 transition-all duration-300 hover:-translate-y-0.5'
               >
                 Book a Free Demo
-              </button>
+              </Link>
             </div>
             <div className='relative rounded-2xl overflow-hidden shadow-2xl'>
               <img
@@ -151,14 +149,12 @@ export default function FeaturesPage() {
             the features most relevant to your business.
           </p>
           <div className='flex flex-col sm:flex-row gap-4 justify-center'>
-            <button
-              onClick={() =>
-                window.dispatchEvent(new Event('open-contact-modal'))
-              }
+            <Link
+              href='/contact'
               className='px-8 py-4 bg-white text-primary-700 font-bold rounded-xl hover:bg-gray-50 transition-all duration-300 hover:-translate-y-0.5 shadow-xl'
             >
               Book a Free Demo
-            </button>
+            </Link>
             <Link
               href='/pricing'
               className='px-8 py-4 bg-transparent border-2 border-white text-white font-bold rounded-xl hover:bg-white/10 transition-all duration-300 hover:-translate-y-0.5'

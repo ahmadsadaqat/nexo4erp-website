@@ -132,7 +132,7 @@ export default function ERPConsultingContent() {
               </span>
             </h1>
             <p className='text-lg sm:text-xl text-gray-600 dark:text-gray-300 leading-relaxed max-w-3xl mb-10'>
-              De-risk your digital transformation. NEXO ERP provides independent consulting, business process re-engineering, data governance, and change management to ensure your ERP deployment succeeds on time and on budget.
+              De-risk your digital transformation. NEXO 4 ERP provides independent consulting, business process re-engineering, data governance, and change management to ensure your ERP deployment succeeds on time and on budget.
             </p>
 
             <div className='flex flex-wrap items-center gap-4'>
@@ -226,7 +226,7 @@ export default function ERPConsultingContent() {
                 </div>
                 <div className='pt-4 border-t border-gray-100 dark:border-zinc-800'>
                   <span className='inline-block px-2.5 py-1 rounded bg-emerald-100 dark:bg-emerald-900/30 text-emerald-700 dark:text-emerald-300 text-xs font-bold uppercase tracking-wider mb-2'>
-                    NEXO ERP Approach
+                    NEXO 4 ERP Approach
                   </span>
                   <p className='text-sm sm:text-base text-gray-900 dark:text-white font-bold'>
                     {item.right}

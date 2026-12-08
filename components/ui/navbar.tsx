@@ -55,7 +55,7 @@ export const Navbar = () => {
               >
                 <Image
                   src='/nexoerp-black.svg'
-                  alt='NEXO ERP Logo'
+                  alt='NEXO 4 ERP Logo'
                   width={136}
                   height={34}
                   style={{ width: 'auto', height: 'auto' }}
@@ -64,7 +64,7 @@ export const Navbar = () => {
                 />
                 <Image
                   src='/nexoerp-white.svg'
-                  alt='NEXO ERP Logo'
+                  alt='NEXO 4 ERP Logo'
                   width={136}
                   height={34}
                   style={{ width: 'auto', height: 'auto' }}

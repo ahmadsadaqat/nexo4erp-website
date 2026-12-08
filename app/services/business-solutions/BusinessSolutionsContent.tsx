@@ -85,7 +85,7 @@ const PILLARS = [
 
 const FAQS = [
   {
-    question: 'What business solutions does NEXO ERP provide?',
+    question: 'What business solutions does NEXO 4 ERP provide?',
     answer:
       'We provide complete enterprise business software suites including cloud ERP, financial accounting, supply chain & multi-warehouse management, FBR digital invoicing integration, POS retail management, and HR/payroll tailored for businesses in Pakistan.',
   },
@@ -133,7 +133,7 @@ export default function BusinessSolutionsContent() {
               </span>
             </h1>
             <p className='text-lg sm:text-xl text-gray-600 dark:text-gray-300 leading-relaxed max-w-3xl mb-10'>
-              Unify your core operations onto a single modern platform. NEXO ERP designs, implements, and supports comprehensive business solutions that automate workflows, secure financial visibility, and drive sustainable growth across Pakistan.
+              Unify your core operations onto a single modern platform. NEXO 4 ERP designs, implements, and supports comprehensive business solutions that automate workflows, secure financial visibility, and drive sustainable growth across Pakistan.
             </p>
 
             <div className='flex flex-wrap items-center gap-4'>
@@ -220,13 +220,13 @@ export default function BusinessSolutionsContent() {
         </div>
       </section>
 
-      {/* Why Choose NEXO */}
+      {/* Why Choose NEXO 4 ERP */}
       <section className='py-20 bg-white dark:bg-zinc-950 border-t border-gray-100 dark:border-zinc-900'>
         <div className='max-w-7xl mx-auto px-4 sm:px-6 lg:px-8'>
           <div className='grid grid-cols-1 lg:grid-cols-2 gap-12 items-center'>
             <div>
               <h2 className='text-3xl sm:text-4xl font-black text-gray-900 dark:text-white tracking-tight mb-6'>
-                Why Pakistani Organizations Rely on NEXO ERP
+                Why Pakistani Organizations Rely on NEXO 4 ERP
               </h2>
               <p className='text-gray-600 dark:text-gray-300 text-lg leading-relaxed mb-6'>
                 Generic ERP implementations often fail because they treat Pakistan like Western markets. We understand the ground realities: fluctuating withholding taxes, cash-on-delivery tracking, local courier APIs, offline-first factory realities, and multi-tier distributor credit rules.

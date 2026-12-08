@@ -3,16 +3,16 @@ import FBRComplianceContent from './FBRComplianceContent'
 import JsonLd from '@/components/JsonLd'
 
 export const metadata: Metadata = {
-  title: 'FBR-Integrated ERP Software in Pakistan | NexoERP',
+  title: 'FBR-Integrated ERP Software in Pakistan | NEXO 4 ERP',
   description:
-    'NexoERP automatically submits every invoice to FBR via PRAL in real time — handling digital invoicing, sales tax, withholding tax, SRB, PRA and payroll compliance in one system. Book a free demo.',
+    'NEXO 4 ERP automatically submits every invoice to FBR via PRAL in real time — handling digital invoicing, sales tax, withholding tax, SRB, PRA and payroll compliance in one system. Book a free demo.',
   alternates: {
     canonical: 'https://www.nexo4erp.com/fbr-erp',
   },
   openGraph: {
     type: 'website',
-    siteName: 'NEXO ERP',
-    title: 'FBR-Integrated ERP for Pakistan — NexoERP',
+    siteName: 'NEXO 4 ERP',
+    title: 'FBR-Integrated ERP for Pakistan — NEXO 4 ERP',
     description:
       'Automate FBR digital invoicing, sales tax, withholding tax and payroll compliance in one ERP — built for Pakistani businesses.',
     url: 'https://www.nexo4erp.com/fbr-erp',
@@ -21,13 +21,13 @@ export const metadata: Metadata = {
         url: '/sales-performance-dashboard.webp',
         width: 1200,
         height: 630,
-        alt: 'NexoERP FBR-Integrated ERP Software — Invoicing Dashboard with QR Code',
+        alt: 'NEXO 4 ERP FBR-Integrated ERP Software — Invoicing Dashboard with QR Code',
       },
     ],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'FBR-Integrated ERP for Pakistan — NexoERP',
+    title: 'FBR-Integrated ERP for Pakistan — NEXO 4 ERP',
     description:
       'Automate FBR digital invoicing, sales tax, withholding tax and payroll compliance in one ERP — built for Pakistani businesses.',
     images: ['/sales-performance-dashboard.webp'],
@@ -48,26 +48,26 @@ const faqSchema = {
     },
     {
       '@type': 'Question',
-      name: 'What is PRAL and how does NexoERP connect to it?',
+      name: 'What is PRAL and how does NEXO 4 ERP connect to it?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'PRAL (Pakistan Revenue Automation Limited) is FBR\'s technology partner that manages the electronic invoicing infrastructure. NexoERP connects directly to PRAL\'s API so that every invoice is automatically transmitted in the required format — no manual uploads, no separate software needed.',
+        text: 'PRAL (Pakistan Revenue Automation Limited) is FBR\'s technology partner that manages the electronic invoicing infrastructure. NEXO 4 ERP connects directly to PRAL\'s API so that every invoice is automatically transmitted in the required format — no manual uploads, no separate software needed.',
       },
     },
     {
       '@type': 'Question',
-      name: 'What taxes does NexoERP handle automatically?',
+      name: 'What taxes does NEXO 4 ERP handle automatically?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'NexoERP manages FBR sales tax invoicing, withholding tax under Section 236, advance income tax, SRB (Sindh), PRA (Punjab), KPRA (KP) provincial taxes, EOBI payroll deductions, and PESSI deductions — all from one unified system.',
+        text: 'NEXO 4 ERP manages FBR sales tax invoicing, withholding tax under Section 236, advance income tax, SRB (Sindh), PRA (Punjab), KPRA (KP) provincial taxes, EOBI payroll deductions, and PESSI deductions — all from one unified system.',
       },
     },
     {
       '@type': 'Question',
-      name: 'Does NexoERP work for both B2B and B2C FBR invoicing?',
+      name: 'Does NEXO 4 ERP work for both B2B and B2C FBR invoicing?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'Absolutely. NexoERP handles both business-to-business and business-to-consumer invoicing. Whether you issue bulk invoices to distributors or point-of-sale receipts to walk-in customers, each transaction is transmitted to FBR with the correct format and tax treatment.',
+        text: 'Absolutely. NEXO 4 ERP handles both business-to-business and business-to-consumer invoicing. Whether you issue bulk invoices to distributors or point-of-sale receipts to walk-in customers, each transaction is transmitted to FBR with the correct format and tax treatment.',
       },
     },
     {
@@ -80,10 +80,10 @@ const faqSchema = {
     },
     {
       '@type': 'Question',
-      name: 'How long does FBR integration setup take with NexoERP?',
+      name: 'How long does FBR integration setup take with NEXO 4 ERP?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'For businesses already using NexoERP, FBR integration can be activated in as little as 2–3 days. For new NexoERP implementations that include FBR compliance, the full setup typically takes 2–4 weeks depending on your business complexity and number of locations.',
+        text: 'For businesses already using NEXO 4 ERP, FBR integration can be activated in as little as 2–3 days. For new NEXO 4 ERP implementations that include FBR compliance, the full setup typically takes 2–4 weeks depending on your business complexity and number of locations.',
       },
     },
   ],
@@ -92,7 +92,7 @@ const faqSchema = {
 const softwareSchema = {
   '@context': 'https://schema.org',
   '@type': 'SoftwareApplication',
-  name: 'NexoERP — FBR-Integrated ERP',
+  name: 'NEXO 4 ERP — FBR-Integrated ERP',
   applicationCategory: 'BusinessApplication',
   operatingSystem: 'Web',
   description:
@@ -113,7 +113,7 @@ const softwareSchema = {
   ],
   provider: {
     '@type': 'Organization',
-    name: 'NEXO ERP',
+    name: 'NEXO 4 ERP',
     url: 'https://www.nexo4erp.com',
   },
 }

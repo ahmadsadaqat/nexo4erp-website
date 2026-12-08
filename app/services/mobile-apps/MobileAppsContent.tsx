@@ -133,7 +133,7 @@ export default function MobileAppsContent() {
               </span>
             </h1>
             <p className='text-lg sm:text-xl text-gray-600 dark:text-gray-300 leading-relaxed max-w-3xl mb-10'>
-              Bring your ERP to the frontlines. NEXO ERP develops dedicated mobile applications for field sales reps, warehouse pickers, delivery drivers, and executives — built with offline-first sync and barcode scanning.
+              Bring your ERP to the frontlines. NEXO 4 ERP develops dedicated mobile applications for field sales reps, warehouse pickers, delivery drivers, and executives — built with offline-first sync and barcode scanning.
             </p>
 
             <div className='flex flex-wrap items-center gap-4'>

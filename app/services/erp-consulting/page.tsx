@@ -31,7 +31,7 @@ const serviceSchema = {
   name: 'ERP Consulting & Implementation Advisory in Pakistan',
   provider: {
     '@type': 'Organization',
-    name: 'NEXO ERP',
+    name: 'NEXO 4 ERP',
   },
   areaServed: 'Pakistan',
   serviceType: 'ERP consulting, business process re-engineering, digital transformation, and legacy data migration advisory',
@@ -73,7 +73,7 @@ const faqSchema = {
 }
 
 export const metadata: Metadata = {
-  title: 'ERP Consulting & Implementation Advisory in Pakistan | NEXO ERP',
+  title: 'ERP Consulting & Implementation Advisory in Pakistan | NEXO 4 ERP',
   description:
     'Independent ERP consulting in Pakistan. Business process re-engineering, vendor selection, data cleansing, ERP rescue audits, and team change management.',
   alternates: {
@@ -81,9 +81,9 @@ export const metadata: Metadata = {
   },
   openGraph: {
     type: 'website',
-    siteName: 'NEXO ERP',
+    siteName: 'NEXO 4 ERP',
     images: [{ url: '/og-image.png' }],
-    title: 'ERP Consulting & Implementation Advisory in Pakistan | NEXO ERP',
+    title: 'ERP Consulting & Implementation Advisory in Pakistan | NEXO 4 ERP',
     description:
       'Independent ERP consulting in Pakistan. Business process re-engineering, vendor selection, data cleansing, ERP rescue audits, and team change management.',
     url: 'https://www.nexo4erp.com/services/erp-consulting',

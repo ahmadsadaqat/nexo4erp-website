@@ -131,7 +131,7 @@ export default function CustomERPSoftwareContent() {
               </span>
             </h1>
             <p className='text-lg sm:text-xl text-gray-600 dark:text-gray-300 leading-relaxed max-w-3xl mb-10'>
-              Stop struggling with rigid, one-size-fits-all software. NEXO ERP builds tailored custom ERP solutions, custom modules, and deep API integrations built on open-source Frappe architecture for Pakistani businesses.
+              Stop struggling with rigid, one-size-fits-all software. NEXO 4 ERP builds tailored custom ERP solutions, custom modules, and deep API integrations built on open-source Frappe architecture for Pakistani businesses.
             </p>
 
             <div className='flex flex-wrap items-center gap-4'>

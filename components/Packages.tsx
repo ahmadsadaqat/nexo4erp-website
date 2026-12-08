@@ -1,18 +1,12 @@
 'use client'
 
 import React from 'react';
+import Link from 'next/link';
 import { Check, ArrowRight } from 'lucide-react';
 import { PACKAGE_TIERS, TRANSLATIONS } from '@/lib/constants';
 import ScrollReveal from '@/components/ScrollReveal';
 
 const Packages: React.FC = () => {
-  const openModal = (e: React.MouseEvent, pkgName: string) => {
-    e.preventDefault();
-    window.dispatchEvent(new CustomEvent('open-contact-modal', { 
-      detail: { subject: `Edition Inquiry: ${pkgName}` } 
-    }));
-  };
-
   const t = TRANSLATIONS.en;
   const erpPackages = PACKAGE_TIERS.filter(p => p.category === 'ERP');
   const hrmsPackages = PACKAGE_TIERS.filter(p => p.category === 'HRMS');
@@ -65,8 +59,8 @@ const Packages: React.FC = () => {
                       </ul>
                     </div>
 
-                    <button
-                      onClick={(e) => openModal(e, tier.name)}
+                    <Link
+                      href="/contact"
                       className={`mt-auto w-full py-3 rounded-xl font-bold transition-all duration-300 transform hover:-translate-y-1 cursor-pointer flex items-center justify-center gap-2 ${
                         tier.isPopular 
                           ? 'bg-zinc-950 text-white hover:bg-zinc-900 dark:bg-white dark:text-zinc-950 dark:hover:bg-zinc-100 shadow-xl dark:shadow-white/10' 
@@ -74,7 +68,7 @@ const Packages: React.FC = () => {
                       }`}
                     >
                       {t.learnMore} <ArrowRight className="w-4 h-4" />
-                    </button>
+                    </Link>
                   </div>
                 </div>
               ))}
@@ -111,12 +105,12 @@ const Packages: React.FC = () => {
                       </ul>
                     </div>
 
-                    <button
-                      onClick={(e) => openModal(e, tier.name)}
+                    <Link
+                      href="/contact"
                       className="mt-8 w-full py-3 rounded-xl font-bold bg-gray-900 dark:bg-white text-white dark:text-gray-900 hover:opacity-90 transition-all flex items-center justify-center gap-2"
                     >
                       Connect with HR Tech Expert
-                    </button>
+                    </Link>
                   </div>
                 </div>
               ))}

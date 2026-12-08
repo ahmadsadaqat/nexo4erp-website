@@ -24,7 +24,7 @@ const Footer: React.FC = () => {
             >
               <Image
                 src='/nexoerp-white.svg'
-                alt='NEXO ERP'
+                alt='NEXO 4 ERP'
                 width={150}
                 height={48}
                 style={{ width: 'auto', height: 'auto' }}
@@ -213,7 +213,7 @@ const Footer: React.FC = () => {
 
         <div className='border-t border-gray-800 dark:border-zinc-900 pt-8 flex flex-col md:flex-row justify-between items-center text-sm text-gray-500'>
           <p dir='ltr'>
-            &copy; {new Date().getFullYear()} NEXO ERP. All rights reserved.
+            &copy; {new Date().getFullYear()} NEXO 4 ERP. All rights reserved.
           </p>
         </div>
       </div>

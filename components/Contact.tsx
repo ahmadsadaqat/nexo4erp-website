@@ -58,7 +58,7 @@ const Contact: React.FC = () => {
   }
 
   const rawPhoneNumber = '+923329400079'
-  const whatsappLink = `https://wa.me/923329400079?text=${encodeURIComponent('Hello, I would like to inquire about NEXO ERP solutions.')}`
+  const whatsappLink = `https://wa.me/923329400079?text=${encodeURIComponent('Hello, I would like to inquire about NEXO 4 ERP solutions.')}`
 
   return (
     <section

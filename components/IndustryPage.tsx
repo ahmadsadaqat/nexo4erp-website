@@ -2,6 +2,7 @@
 
 import React, { useEffect } from 'react'
 import Image from 'next/image'
+import Link from 'next/link'
 import { Industry } from '@/lib/types'
 import { Check, ArrowLeft } from 'lucide-react'
 import ScrollReveal from '@/components/ScrollReveal'
@@ -21,20 +22,6 @@ const IndustryPage: React.FC<IndustryPageProps> = ({
   }, [industry])
 
   const t = TRANSLATIONS.en
-
-  const openModal = (e: React.MouseEvent, type: 'demo' | 'consult') => {
-    e.preventDefault()
-    const subject =
-      type === 'demo'
-        ? `Industry Demo: ${industry.name}`
-        : `Consultation: ${industry.name}`
-
-    window.dispatchEvent(
-      new CustomEvent('open-contact-modal', {
-        detail: { subject },
-      }),
-    )
-  }
 
   return (
     <div className='bg-transparent min-h-screen pb-20'>
@@ -76,18 +63,18 @@ const IndustryPage: React.FC<IndustryPageProps> = ({
                 {industry.heroSubheadline}
               </p>
               <div className='flex flex-col sm:flex-row gap-4'>
-                <button
-                  onClick={(e) => openModal(e, 'demo')}
+                <Link
+                  href='/contact'
                   className='px-8 py-4 bg-primary-600 hover:bg-primary-500 text-white font-bold rounded-xl shadow-xl transition-all transform hover:-translate-y-1'
                 >
                   {t.requestIndustryDemo}
-                </button>
-                <button
-                  onClick={(e) => openModal(e, 'consult')}
+                </Link>
+                <Link
+                  href='/contact'
                   className='px-8 py-4 bg-white/80 dark:bg-zinc-900/80 backdrop-blur-md border border-gray-200 dark:border-zinc-800 text-gray-900 dark:text-white font-bold rounded-xl shadow-md transition-all transform hover:-translate-y-1'
                 >
                   {t.consultSpecialist}
-                </button>
+                </Link>
               </div>
             </div>
           </ScrollReveal>
@@ -125,7 +112,7 @@ const IndustryPage: React.FC<IndustryPageProps> = ({
         </div>
       </section>
 
-      {/* 3️⃣ HOW NEXO SOLVES IT */}
+      {/* 3️⃣ HOW NEXO 4 ERP SOLVES IT */}
       <section className='py-24 bg-primary-600/90 dark:bg-primary-700/90 text-white backdrop-blur-sm relative overflow-hidden'>
         <div className='absolute top-0 right-0 w-1/3 h-full bg-white/5 skew-x-12 transform translate-x-1/2'></div>
         <div className='max-w-4xl mx-auto px-4 text-center relative z-10'>
@@ -146,7 +133,7 @@ const IndustryPage: React.FC<IndustryPageProps> = ({
           <ScrollReveal>
             <div className='text-center mb-16'>
               <h2 className='text-3xl font-bold text-gray-900 dark:text-white mb-4'>
-                Strategic NEXO Editions for {industry.name}
+                Strategic NEXO 4 ERP Editions for {industry.name}
               </h2>
               <p className='text-gray-500 dark:text-gray-400 text-lg'>
                 Modular frameworks designed for institutional scale.
@@ -176,21 +163,12 @@ const IndustryPage: React.FC<IndustryPageProps> = ({
                       </li>
                     ))}
                   </ul>
-                  <button
-                    onClick={(e) => {
-                      e.preventDefault()
-                      window.dispatchEvent(
-                        new CustomEvent('open-contact-modal', {
-                          detail: {
-                            subject: `Package Inquiry: ${pkg.name}`,
-                          },
-                        }),
-                      )
-                    }}
-                    className='w-full py-3.5 bg-gray-900 dark:bg-white text-white dark:text-gray-900 font-bold rounded-xl hover:opacity-90 shadow-lg'
+                  <Link
+                    href='/contact'
+                    className='block w-full py-3.5 bg-gray-900 dark:bg-white text-white dark:text-gray-900 font-bold rounded-xl hover:opacity-90 shadow-lg text-center'
                   >
                     Select Edition
-                  </button>
+                  </Link>
                 </div>
               </ScrollReveal>
             ))}
@@ -238,30 +216,21 @@ const IndustryPage: React.FC<IndustryPageProps> = ({
                   Elevate Your {industry.name} Operations
                 </h2>
                 <p className='text-primary-100 text-lg mb-10 max-w-2xl mx-auto font-medium'>
-                  Join global leaders who use NEXO 4 to gain zero-chaos control and measurable ROI within months.
+                  Join global leaders who use NEXO 4 ERP to gain zero-chaos control and measurable ROI within months.
                 </p>
                 <div className='flex flex-col sm:flex-row gap-4 justify-center'>
-                  <button
-                    onClick={(e) => openModal(e, 'demo')}
+                  <Link
+                    href='/contact'
                     className='px-10 py-5 bg-white text-primary-900 font-extrabold rounded-xl shadow-xl hover:shadow-white/20 transition-all transform hover:-translate-y-1'
                   >
                     Start Your Free Demo Edition
-                  </button>
-                  <button
-                    onClick={(e) => {
-                      e.preventDefault()
-                      window.dispatchEvent(
-                        new CustomEvent('open-contact-modal', {
-                          detail: {
-                            subject: 'Case Studies Request',
-                          },
-                        }),
-                      )
-                    }}
+                  </Link>
+                  <Link
+                    href='/contact'
                     className='px-10 py-5 bg-transparent border-2 border-white/30 text-white font-extrabold rounded-xl hover:bg-white/10 transition-all'
                   >
                     View Case Studies
-                  </button>
+                  </Link>
                 </div>
               </div>
             </div>

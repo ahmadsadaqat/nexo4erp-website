@@ -5,7 +5,7 @@ import { notFound } from 'next/navigation'
 const CITY_PAGES = {
   lahore: {
     name: 'Lahore',
-    title: 'ERPNext & Odoo Consultants in Lahore | NEXO ERP',
+    title: 'ERPNext & Odoo Consultants in Lahore | NEXO 4 ERP',
     description:
       'ERP implementation, migration, customization, and support services for businesses in Lahore.',
     content:
@@ -13,7 +13,7 @@ const CITY_PAGES = {
   },
   karachi: {
     name: 'Karachi',
-    title: 'ERPNext & Odoo Consultants in Karachi | NEXO ERP',
+    title: 'ERPNext & Odoo Consultants in Karachi | NEXO 4 ERP',
     description:
       'ERPNext and Odoo consulting services for companies operating in Karachi and surrounding areas.',
     content:
@@ -21,7 +21,7 @@ const CITY_PAGES = {
   },
   islamabad: {
     name: 'Islamabad',
-    title: 'ERPNext & Odoo Consultants in Islamabad | NEXO ERP',
+    title: 'ERPNext & Odoo Consultants in Islamabad | NEXO 4 ERP',
     description:
       'ERP implementation and support for companies in Islamabad looking to modernize operations with ERPNext or Odoo.',
     content:
@@ -39,7 +39,7 @@ export async function generateMetadata({
 
   if (!city) {
     return {
-      title: 'Location Not Found | NEXO ERP',
+      title: 'Location Not Found | NEXO 4 ERP',
       description: 'The requested location page was not found.',
     }
   }

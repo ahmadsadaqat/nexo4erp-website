@@ -2,6 +2,7 @@
 
 import React, { useState } from 'react'
 import Image from 'next/image'
+import Link from 'next/link'
 import { Check, ChevronRight } from 'lucide-react'
 import { FEATURES, FEATURE_TABS, TRANSLATIONS } from '@/lib/constants'
 import ScrollReveal from '@/components/ScrollReveal'
@@ -9,11 +10,6 @@ import ScrollReveal from '@/components/ScrollReveal'
 const Features = () => {
   const [activeTab, setActiveTab] = useState(FEATURE_TABS[0].id)
   const t = TRANSLATIONS.en
-
-  const openModal = (e: React.MouseEvent) => {
-    e.preventDefault()
-    window.dispatchEvent(new Event('open-contact-modal'))
-  }
 
   return (
     <section
@@ -100,14 +96,13 @@ const Features = () => {
                             </li>
                           ))}
                         </ul>
-                        <a
-                          href='#'
-                          onClick={openModal}
+                        <Link
+                          href='/contact'
                           className='inline-flex px-8 py-3 bg-zinc-950 text-white hover:bg-zinc-900 dark:bg-white dark:text-zinc-950 dark:hover:bg-zinc-100 font-bold rounded-xl shadow-xl dark:shadow-white/10 transition-all duration-300 transform hover:-translate-y-1 items-center gap-2 cursor-pointer'
                         >
                           {t.learnMore}{' '}
                           <ChevronRight className='w-4 h-4' />
-                        </a>
+                        </Link>
                       </div>
                       <div className='relative h-80 lg:h-96 rounded-2xl overflow-hidden shadow-2xl group'>
                         <div className='absolute inset-0 bg-gradient-to-t from-black/60 to-transparent z-10'></div>

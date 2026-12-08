@@ -31,7 +31,7 @@ const serviceSchema = {
   name: 'Odoo Implementation Services',
   provider: {
     '@type': 'Organization',
-    name: 'NEXO ERP',
+    name: 'NEXO 4 ERP',
   },
   areaServed: 'Pakistan',
   serviceType: 'Odoo implementation, customization, migration, and support',
@@ -73,19 +73,19 @@ const faqSchema = {
 }
 
 export const metadata: Metadata = {
-  title: 'Odoo ERP Implementation & Support in Pakistan | NEXO ERP',
+  title: 'Odoo ERP Implementation & Support in Pakistan | NEXO 4 ERP',
   description:
-    'NEXO ERP delivers Odoo ERP implementation, customization, and support services across Pakistan. Lahore, Karachi, Islamabad. Manufacturing, retail, services & more.',
+    'NEXO 4 ERP delivers Odoo ERP implementation, customization, and support services across Pakistan. Lahore, Karachi, Islamabad. Manufacturing, retail, services & more.',
   alternates: {
     canonical: 'https://www.nexo4erp.com/services/odoo',
   },
   openGraph: {
     type: 'website',
-    siteName: 'NEXO ERP',
+    siteName: 'NEXO 4 ERP',
     images: [{ url: '/og-image.png' }],
-    title: 'Odoo ERP Implementation & Support in Pakistan | NEXO ERP',
+    title: 'Odoo ERP Implementation & Support in Pakistan | NEXO 4 ERP',
     description:
-      'NEXO ERP delivers Odoo ERP implementation, customization, and support services across Pakistan.',
+      'NEXO 4 ERP delivers Odoo ERP implementation, customization, and support services across Pakistan.',
     url: 'https://www.nexo4erp.com/services/odoo',
   },
 }

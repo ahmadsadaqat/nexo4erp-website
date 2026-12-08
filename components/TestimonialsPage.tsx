@@ -2,6 +2,7 @@
 
 import React from 'react'
 import Image from 'next/image'
+import Link from 'next/link'
 import { ArrowLeft, Quote, Star, ArrowRight } from 'lucide-react'
 import { TRANSLATIONS } from '@/lib/constants'
 import ScrollReveal from '@/components/ScrollReveal'
@@ -34,7 +35,7 @@ const TestimonialsPage: React.FC<TestimonialsPageProps> = ({
               Success Stories
             </h1>
             <p className='text-xl text-gray-500 dark:text-gray-400 font-medium'>
-              See how NEXO 4 has transformed operations for leading organizations across the region.
+              See how NEXO 4 ERP has transformed operations for leading organizations across the region.
             </p>
           </ScrollReveal>
         </div>
@@ -89,14 +90,12 @@ const TestimonialsPage: React.FC<TestimonialsPageProps> = ({
                 <p className='text-primary-100 mb-8'>
                   Let us help you achieve maximum efficiency for your operations.
                 </p>
-                <button
-                  onClick={() =>
-                    window.dispatchEvent(new Event('open-contact-modal'))
-                  }
+                <Link
+                  href='/contact'
                   className='px-8 py-3 bg-white text-primary-700 font-bold rounded-xl shadow-lg hover:bg-primary-50 transition-colors flex items-center gap-2'
                 >
                   Get Started <ArrowRight size={18} />
-                </button>
+                </Link>
               </div>
             </ScrollReveal>
           </div>

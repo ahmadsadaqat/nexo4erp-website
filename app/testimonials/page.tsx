@@ -31,7 +31,7 @@ export default function TestimonialsPage() {
             </h1>
             <p className='text-xl text-gray-500 dark:text-gray-400 max-w-2xl mx-auto'>
               See what industry leaders and enterprise teams have to say about
-              their journey with NEXO ERP.
+              their journey with NEXO 4 ERP.
             </p>
           </div>
         </div>
@@ -109,17 +109,15 @@ export default function TestimonialsPage() {
             Ready to Write Your Success Story?
           </h2>
           <p className='text-gray-600 dark:text-gray-400 mb-8'>
-            Join hundreds of businesses that trust NEXO ERP to run their
+            Join hundreds of businesses that trust NEXO 4 ERP to run their
             operations.
           </p>
-          <button
-            onClick={() =>
-              window.dispatchEvent(new Event('open-contact-modal'))
-            }
-            className='px-8 py-4 bg-zinc-950 text-white hover:bg-zinc-900 dark:bg-white dark:text-zinc-950 dark:hover:bg-zinc-100 font-bold rounded-xl shadow-xl dark:shadow-white/10 transition-all duration-300 hover:-translate-y-0.5'
+          <Link
+            href='/contact'
+            className='inline-block px-8 py-4 bg-zinc-950 text-white hover:bg-zinc-900 dark:bg-white dark:text-zinc-950 dark:hover:bg-zinc-100 font-bold rounded-xl shadow-xl dark:shadow-white/10 transition-all duration-300 hover:-translate-y-0.5'
           >
             Book a Free Demo
-          </button>
+          </Link>
         </div>
       </section>
     </main>

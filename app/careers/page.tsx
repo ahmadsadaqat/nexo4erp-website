@@ -9,7 +9,7 @@ const OPEN_ROLES = [
     department: 'Implementation',
     location: 'Lahore, Pakistan / Remote',
     type: 'Full-time',
-    description: 'Lead enterprise ERP implementations, guide clients through discovery, configuration, and go-live with NEXO 4.',
+    description: 'Lead enterprise ERP implementations, guide clients through discovery, configuration, and go-live with NEXO 4 ERP.',
   },
   {
     title: 'Full-Stack Developer (Next.js)',
@@ -38,7 +38,7 @@ const VALUES = [
   { icon: Rocket, title: 'Ship Fast, Learn Faster', desc: 'We move with urgency and embrace iteration. Every sprint, every client, every feedback loop makes us better.', color: 'text-amber-500', bg: 'bg-amber-100 dark:bg-amber-900/20' },
   { icon: Users, title: 'Clients First', desc: 'Our clients\' success is our success. We go beyond the contract to ensure transformative outcomes.', color: 'text-blue-500', bg: 'bg-blue-100 dark:bg-blue-900/20' },
   { icon: Heart, title: 'Genuine Care', desc: 'We hire for character and culture add. We take care of our team with great benefits and real flexibility.', color: 'text-rose-500', bg: 'bg-rose-100 dark:bg-rose-900/20' },
-  { icon: Zap, title: 'Bias for Impact', desc: 'Every role at NEXO 4 is tied to measurable outcomes. We reward ownership and initiative.', color: 'text-violet-500', bg: 'bg-violet-100 dark:bg-violet-900/20' },
+  { icon: Zap, title: 'Bias for Impact', desc: 'Every role at NEXO 4 ERP is tied to measurable outcomes. We reward ownership and initiative.', color: 'text-violet-500', bg: 'bg-violet-100 dark:bg-violet-900/20' },
 ]
 
 export default function CareersPage() {
@@ -86,11 +86,11 @@ export default function CareersPage() {
         <div className='max-w-7xl mx-auto px-4 sm:px-6 lg:px-8'>
           <div className='text-center mb-14'>
             <h2 className='text-3xl md:text-4xl font-bold text-gray-900 dark:text-white mb-4'>
-              Why Join NEXO 4?
+              Why Join NEXO 4 ERP?
             </h2>
             <p className='text-gray-500 dark:text-gray-400 max-w-xl mx-auto'>
               We don&apos;t just build products — we build careers. Here&apos;s
-              what makes NEXO 4 different.
+              what makes NEXO 4 ERP different.
             </p>
           </div>
           <div className='grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6'>
@@ -153,14 +153,12 @@ export default function CareersPage() {
                       {role.description}
                     </p>
                   </div>
-                  <button
-                    onClick={() =>
-                      window.dispatchEvent(new Event('open-contact-modal'))
-                    }
+                  <Link
+                    href='/contact'
                     className='flex items-center gap-2 px-5 py-2.5 bg-primary-600 text-white font-bold text-sm rounded-xl hover:bg-primary-500 transition-all duration-300 group-hover:shadow-lg group-hover:shadow-primary-600/20 whitespace-nowrap flex-shrink-0'
                   >
                     Apply Now <ArrowRight className='w-4 h-4' />
-                  </button>
+                  </Link>
                 </div>
               </div>
             ))}
@@ -174,7 +172,7 @@ export default function CareersPage() {
             </h3>
             <p className='text-primary-100 mb-6'>
               We&apos;re always on the lookout for exceptional talent. Send us
-              your CV and a note about what you&apos;d like to build at NEXO 4.
+              your CV and a note about what you&apos;d like to build at NEXO 4 ERP.
             </p>
             <a
               href='mailto:careers@nexo4erp.com'

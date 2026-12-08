@@ -12,20 +12,20 @@ export async function generateMetadata({
 
   if (!industry) {
     return {
-      title: 'Industry Solution Not Found | NEXO ERP',
+      title: 'Industry Solution Not Found | NEXO 4 ERP',
       description: 'The requested industry solution page could not be found.',
     }
   }
 
   return {
-    title: `${industry.name} ERP Solutions in Pakistan | NEXO ERP`,
+    title: `${industry.name} ERP Solutions in Pakistan | NEXO 4 ERP`,
     description: industry.description,
     alternates: {
       canonical: `https://www.nexo4erp.com/industries/${industry.id}`,
     },
     openGraph: {
-      siteName: 'NEXO ERP',
-      title: `${industry.name} ERP Solutions in Pakistan | NEXO ERP`,
+      siteName: 'NEXO 4 ERP',
+      title: `${industry.name} ERP Solutions in Pakistan | NEXO 4 ERP`,
       description: industry.description,
       url: `https://www.nexo4erp.com/industries/${industry.id}`,
       type: 'article',

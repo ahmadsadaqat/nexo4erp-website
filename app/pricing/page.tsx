@@ -26,7 +26,7 @@ export default function PricingPage() {
           </Link>
           <div className='text-center max-w-4xl mx-auto'>
             <h2 className='text-primary-600 dark:text-primary-400 font-semibold tracking-wide uppercase text-sm mb-3'>
-              NEXO Editions
+              NEXO 4 ERP Editions
             </h2>
             <h1 className='text-4xl md:text-6xl font-bold text-gray-900 dark:text-white mb-6'>
               Choose Your{' '}
@@ -98,18 +98,16 @@ export default function PricingPage() {
                       </li>
                     ))}
                   </ul>
-                  <button
-                    onClick={() =>
-                      window.dispatchEvent(new Event('open-contact-modal'))
-                    }
-                    className={`w-full py-3.5 font-bold rounded-xl transition-all duration-300 hover:-translate-y-0.5 ${
+                  <Link
+                    href='/contact'
+                    className={`block w-full py-3.5 font-bold rounded-xl transition-all duration-300 hover:-translate-y-0.5 text-center ${
                       tier.isPopular
                         ? 'bg-zinc-950 text-white hover:bg-zinc-900 dark:bg-white dark:text-zinc-950 dark:hover:bg-zinc-100 shadow-xl dark:shadow-white/10'
                         : 'bg-gray-100 dark:bg-zinc-800 text-gray-800 dark:text-white hover:bg-primary-50 dark:hover:bg-zinc-700'
                     }`}
                   >
                     Explore Edition
-                  </button>
+                  </Link>
                 </div>
               )
             })}
@@ -147,14 +145,12 @@ export default function PricingPage() {
                     </li>
                   ))}
                 </ul>
-                <button
-                  onClick={() =>
-                    window.dispatchEvent(new Event('open-contact-modal'))
-                  }
-                  className='w-full py-3.5 bg-gray-100 dark:bg-zinc-800 text-gray-800 dark:text-white font-bold rounded-xl hover:bg-primary-50 dark:hover:bg-zinc-700 transition-all duration-300 hover:-translate-y-0.5'
+                <Link
+                  href='/contact'
+                  className='block w-full py-3.5 bg-gray-100 dark:bg-zinc-800 text-gray-800 dark:text-white font-bold rounded-xl hover:bg-primary-50 dark:hover:bg-zinc-700 transition-all duration-300 hover:-translate-y-0.5 text-center'
                 >
                   Explore Edition
-                </button>
+                </Link>
               </div>
             ))}
           </div>
@@ -168,17 +164,15 @@ export default function PricingPage() {
             Need help choosing the right edition?
           </p>
           <h2 className='text-2xl font-bold text-gray-900 dark:text-white mb-6'>
-            Talk to a NEXO Specialist
+            Talk to a NEXO 4 ERP Specialist
           </h2>
           <div className='flex flex-col sm:flex-row gap-4 justify-center'>
-            <button
-              onClick={() =>
-                window.dispatchEvent(new Event('open-contact-modal'))
-              }
+            <Link
+              href='/contact'
               className='px-8 py-4 bg-zinc-950 text-white hover:bg-zinc-900 dark:bg-white dark:text-zinc-950 dark:hover:bg-zinc-100 font-bold rounded-xl shadow-xl dark:shadow-white/10 transition-all duration-300 hover:-translate-y-0.5'
             >
               Book a Free Demo
-            </button>
+            </Link>
             <Link
               href='/faqs'
               className='px-8 py-4 bg-gray-100 dark:bg-zinc-800 text-gray-800 dark:text-white font-bold rounded-xl hover:bg-gray-200 dark:hover:bg-zinc-700 transition-all duration-300'

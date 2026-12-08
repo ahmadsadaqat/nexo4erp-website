@@ -4,7 +4,7 @@ import JsonLd from '@/components/JsonLd'
 
 const FAQS = [
   {
-    question: 'What business solutions does NEXO ERP provide?',
+    question: 'What business solutions does NEXO 4 ERP provide?',
     answer:
       'We provide complete enterprise business software suites including cloud ERP, financial accounting, supply chain & multi-warehouse management, FBR digital invoicing integration, POS retail management, and HR/payroll tailored for businesses in Pakistan.',
   },
@@ -31,7 +31,7 @@ const serviceSchema = {
   name: 'Enterprise Business Solutions in Pakistan',
   provider: {
     '@type': 'Organization',
-    name: 'NEXO ERP',
+    name: 'NEXO 4 ERP',
   },
   areaServed: 'Pakistan',
   serviceType: 'Business software, ERP solutions, workflow automation, and financial systems',
@@ -73,19 +73,19 @@ const faqSchema = {
 }
 
 export const metadata: Metadata = {
-  title: 'Enterprise Business Solutions in Pakistan | NEXO ERP',
+  title: 'Enterprise Business Solutions in Pakistan | NEXO 4 ERP',
   description:
-    'Modern business solutions for Pakistani enterprises. Automate workflows, unify finance, manage multi-warehouse inventory, and ensure FBR compliance with NEXO ERP.',
+    'Modern business solutions for Pakistani enterprises. Automate workflows, unify finance, manage multi-warehouse inventory, and ensure FBR compliance with NEXO 4 ERP.',
   alternates: {
     canonical: 'https://www.nexo4erp.com/services/business-solutions',
   },
   openGraph: {
     type: 'website',
-    siteName: 'NEXO ERP',
+    siteName: 'NEXO 4 ERP',
     images: [{ url: '/og-image.png' }],
-    title: 'Enterprise Business Solutions in Pakistan | NEXO ERP',
+    title: 'Enterprise Business Solutions in Pakistan | NEXO 4 ERP',
     description:
-      'Modern business solutions for Pakistani enterprises. Automate workflows, unify finance, manage multi-warehouse inventory, and ensure FBR compliance with NEXO ERP.',
+      'Modern business solutions for Pakistani enterprises. Automate workflows, unify finance, manage multi-warehouse inventory, and ensure FBR compliance with NEXO 4 ERP.',
     url: 'https://www.nexo4erp.com/services/business-solutions',
   },
 }

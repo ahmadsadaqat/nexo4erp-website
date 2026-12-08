@@ -73,7 +73,7 @@ export default function AboutContent() {
           </Link>
           <div className='text-center max-w-4xl mx-auto'>
             <h2 className='text-primary-600 dark:text-primary-400 font-semibold tracking-wide uppercase text-sm mb-3'>
-              About NEXO ERP
+              About NEXO 4 ERP
             </h2>
             <h1 className='text-4xl md:text-6xl font-bold text-gray-900 dark:text-white mb-6'>
               Pakistan&apos;s ERPNext & Odoo{' '}
@@ -93,7 +93,7 @@ export default function AboutContent() {
           </h2>
           <div className='space-y-6 text-gray-600 dark:text-gray-400 text-lg leading-relaxed'>
             <p>
-              NEXO ERP was founded with a straightforward belief: Pakistani
+              NEXO 4 ERP was founded with a straightforward belief: Pakistani
               businesses deserve enterprise-grade ERP without enterprise-grade
               licensing costs. For many years, we&apos;ve been implementing
               Frappe ERPNext and Odoo for businesses across Pakistan — cutting
@@ -101,10 +101,10 @@ export default function AboutContent() {
               delivering systems that teams actually use.
             </p>
             <p>
-              We built nexoERP — our branded ERPNext implementation framework —
+              We built NEXO 4 ERP — our branded ERPNext implementation framework —
               because we saw the same problems repeat across every project:
               misconfigured workflows, untrained users, no local compliance
-              setup, and no support after go-live. nexoERP is our answer to
+              setup, and no support after go-live. NEXO 4 ERP is our answer to
               that.
             </p>
           </div>
@@ -139,7 +139,7 @@ export default function AboutContent() {
       <section className='py-16 bg-white dark:bg-zinc-950'>
         <div className='max-w-4xl mx-auto px-4 sm:px-6 lg:px-8'>
           <h2 className='text-3xl font-bold text-gray-900 dark:text-white mb-8'>
-            Why Businesses in Pakistan Choose NEXO ERP
+            Why Businesses in Pakistan Choose NEXO 4 ERP
           </h2>
           <div className='space-y-4'>
             {TRUST_POINTS.map((point, idx) => (
@@ -193,7 +193,7 @@ export default function AboutContent() {
       <section className='py-20 bg-primary-600 dark:bg-primary-900/30'>
         <div className='max-w-4xl mx-auto px-4 text-center'>
           <h2 className='text-3xl md:text-4xl font-bold text-white mb-4'>
-            Ready to See nexoERP in Action?
+            Ready to See NEXO 4 ERP in Action?
           </h2>
           <p className='text-primary-100 text-lg mb-8 max-w-2xl mx-auto'>
             Get a free 30-minute consultation with our ERP consultants.

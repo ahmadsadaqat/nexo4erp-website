@@ -53,8 +53,8 @@ const BlogPage: React.FC<BlogPageProps> = ({
     const shareUrl = `${window.location.origin}/?blogId=${selectedPost?.id}`
 
     const shareData = {
-      title: selectedPost?.title || 'NEXO ERP Insights',
-      text: selectedPost?.excerpt || 'Check out this article from NEXO ERP',
+      title: selectedPost?.title || 'NEXO 4 ERP Insights',
+      text: selectedPost?.excerpt || 'Check out this article from NEXO 4 ERP',
       url: shareUrl,
     }
 
@@ -233,7 +233,7 @@ const BlogPage: React.FC<BlogPageProps> = ({
               <ArrowLeft className='w-3 h-3' /> {t.backHome}
             </button>
             <h1 className='text-5xl md:text-8xl font-black text-gray-900 dark:text-white mb-8 leading-none tracking-tighter'>
-              NEXO Insights
+              NEXO 4 ERP Insights
             </h1>
             <p className='text-xl text-gray-500 dark:text-gray-400 font-medium leading-relaxed'>
               In-depth articles on ERP technology, digital transformation, and the future of intelligent business.

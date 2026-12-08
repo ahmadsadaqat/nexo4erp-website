@@ -63,7 +63,7 @@ export const NAV_LINKS: NavLink[] = [
   { label: 'Solutions', href: '#solutions' },
   { label: 'Features', href: '#features' },
   { label: 'Industries', href: '#industries' },
-  { label: 'NEXO Editions', href: '#packages' },
+  { label: 'NEXO 4 ERP Editions', href: '#packages' },
   { label: 'Blog', href: '#blog' },
   { label: 'About', href: '#about' },
 ]
@@ -74,7 +74,7 @@ export const TRANSLATIONS: any = {
     heroHeadline:
       'ERPNext & Odoo Implementation Services for Pakistani Businesses',
     heroSubheadline:
-      'NEXO ERP is a Lahore-based ERP implementation company with extensive hands-on Frappe ERPNext and Odoo experience. We help manufacturing, retail, healthcare, and logistics businesses across Pakistan eliminate manual processes, unify operations, and grow \u2014 with open-source ERP that actually fits your business.',
+      'NEXO 4 ERP is a Lahore-based ERP implementation company with extensive hands-on Frappe ERPNext and Odoo experience. We help manufacturing, retail, healthcare, and logistics businesses across Pakistan eliminate manual processes, unify operations, and grow \u2014 with open-source ERP that actually fits your business.',
     solutions: 'Services',
     features: 'Features',
     industries: 'Industries',
@@ -98,7 +98,7 @@ export const TRANSLATIONS: any = {
       'A complete suite of tools designed to optimize every aspect of your business operations.',
     integrationsHeader: 'Seamlessly integrated with your favourite tools',
     trustedClientsHeader: 'Trusted by Industry Leaders',
-    aboutHeader: 'Why Businesses in Pakistan Choose NEXO ERP',
+    aboutHeader: 'Why Businesses in Pakistan Choose NEXO 4 ERP',
     supportHeader: 'ERPNext & Odoo Questions, Answered',
     supportSub:
       'Clear answers about implementation timelines, migration, compliance, support, and choosing the right ERP for Pakistan.',
@@ -128,12 +128,12 @@ export const TRANSLATIONS: any = {
     testimonialsHeader: 'Testimonials',
     testimonialsSub: 'Chosen By The Best',
     testimonialsDesc:
-      'See what our partners have to say about their journey with NEXO ERP.',
+      'See what our partners have to say about their journey with NEXO 4 ERP.',
     blogHeader: 'Insights',
     blogSub: 'Latest News & Articles',
     blogDesc:
       'Stay ahead of the curve with expert insights on ERPNext, Odoo, and ERP implementation in Pakistan.',
-    modalConnect: 'Connect with NEXO ERP',
+    modalConnect: 'Connect with NEXO 4 ERP',
     modalSub: 'Complete the details below to start your journey.',
     modalSubject: 'Subject',
     modalSubjectPlaceholder: 'e.g. ERPNext Implementation',
@@ -166,7 +166,7 @@ export const SOLUTIONS_CONTENT = [
     id: 'erpnext-implementation',
     title: 'Fresh ERPNext Implementation',
     description:
-      'From initial scoping to go-live, we implement ERPNext (via our nexoERP platform) tailored to your industry — manufacturing, retail, NGO, healthcare, logistics, or professional services.',
+      'From initial scoping to go-live, we implement ERPNext (via our NEXO 4 ERP platform) tailored to your industry — manufacturing, retail, NGO, healthcare, logistics, or professional services.',
     icon: Database,
   },
   {
@@ -214,7 +214,7 @@ export const INDUSTRIES: Industry[] = [
     icon: Factory,
     heroHeadline: 'ERP Built for Manufacturing Excellence',
     heroSubheadline:
-      'From raw material to finished goods—fully controlled. Optimize shop-floor operations, eliminate wastage, and drive precision with NEXO 4.',
+      'From raw material to finished goods—fully controlled. Optimize shop-floor operations, eliminate wastage, and drive precision with NEXO 4 ERP.',
     bgImage: '/Manufacturing.jpg',
     painPoints: [
       {
@@ -239,7 +239,7 @@ export const INDUSTRIES: Industry[] = [
       },
     ],
     solvesDescription:
-      'NEXO ERP integrates manufacturing, inventory, finance, and quality into one cohesive ecosystem. Designed for growing and enterprise-scale manufacturers, it provides the authoritative oversight needed to manage complex multi-level BOMs and high-volume production cycles with absolute confidence.',
+      'NEXO 4 ERP integrates manufacturing, inventory, finance, and quality into one cohesive ecosystem. Designed for growing and enterprise-scale manufacturers, it provides the authoritative oversight needed to manage complex multi-level BOMs and high-volume production cycles with absolute confidence.',
     packages: [
       {
         name: 'Manufacturing Edition Pro',
@@ -356,7 +356,7 @@ export const INDUSTRIES: Industry[] = [
       },
     ],
     solvesDescription:
-      'NEXO ERP connects POS, inventory, finance, and HR in real time—giving retailers complete control across single or multi-store operations. Our unified architecture ensures that every transaction is instantly reflected in your ledger and stock levels.',
+      'NEXO 4 ERP connects POS, inventory, finance, and HR in real time—giving retailers complete control across single or multi-store operations. Our unified architecture ensures that every transaction is instantly reflected in your ledger and stock levels.',
     packages: [
       {
         name: 'Retail Edition Essentials',
@@ -470,7 +470,7 @@ export const INDUSTRIES: Industry[] = [
       },
     ],
     solvesDescription:
-      'NEXO 4 for Healthcare bridges the gap between medical care and administrative efficiency. By automating pharmacy stock management and staff scheduling, we allow your team to focus on what matters most: patient outcomes.',
+      'NEXO 4 ERP for Healthcare bridges the gap between medical care and administrative efficiency. By automating pharmacy stock management and staff scheduling, we allow your team to focus on what matters most: patient outcomes.',
     packages: [
       {
         name: 'Healthcare Edition Pro',
@@ -562,7 +562,7 @@ export const INDUSTRIES: Industry[] = [
       },
     ],
     solvesDescription:
-      'NEXO 4 simplifies campus management. We integrate student fee collection with your central ledger and link staff HR with departmental performance, creating a transparent, growth-driven institution.',
+      'NEXO 4 ERP simplifies campus management. We integrate student fee collection with your central ledger and link staff HR with departmental performance, creating a transparent, growth-driven institution.',
     packages: [
       {
         name: 'Education Edition Pro',
@@ -660,7 +660,7 @@ export const INDUSTRIES: Industry[] = [
       },
     ],
     solvesDescription:
-      'Speed and transparency are the pillars of logistics. NEXO ERP automates the heavy lifting of route planning and fleet maintenance, letting you focus on growth.',
+      'Speed and transparency are the pillars of logistics. NEXO 4 ERP automates the heavy lifting of route planning and fleet maintenance, letting you focus on growth.',
     packages: [
       {
         name: 'Logistics Edition Pro',
@@ -747,7 +747,7 @@ export const INDUSTRIES: Industry[] = [
       },
     ],
     solvesDescription:
-      'NEXO 4 provides the robust infrastructure needed for the energy sector. We centralize maintenance schedules and quality audits into a single dashboard, ensuring every rig operates at peak efficiency and safety.',
+      'NEXO 4 ERP provides the robust infrastructure needed for the energy sector. We centralize maintenance schedules and quality audits into a single dashboard, ensuring every rig operates at peak efficiency and safety.',
     packages: [
       {
         name: 'Energy Edition Pro',
@@ -839,7 +839,7 @@ export const INDUSTRIES: Industry[] = [
       },
     ],
     solvesDescription:
-      'Success in trading is built on speed and data. NEXO 4 unifies your buying cycles with your CRM, ensuring that your sales team always knows exactly what is in stock and at what margin.',
+      'Success in trading is built on speed and data. NEXO 4 ERP unifies your buying cycles with your CRM, ensuring that your sales team always knows exactly what is in stock and at what margin.',
     packages: [
       {
         name: 'Trading Edition Pro',
@@ -906,7 +906,7 @@ export const INDUSTRIES: Industry[] = [
     name: 'Construction',
     description: 'Project timelines, job costing, and resource management.',
     icon: HardHat,
-    heroHeadline: 'Command Your Construction Projects with NEXO 4',
+    heroHeadline: 'Command Your Construction Projects with NEXO 4 ERP',
     heroSubheadline:
       'Master job costing, track heavy equipment, and manage multi-site payroll in one authoritative system.',
     bgImage:
@@ -929,7 +929,7 @@ export const INDUSTRIES: Industry[] = [
       },
     ],
     solvesDescription:
-      'NEXO 4 for Construction is designed for the field and the office. We link project milestones directly with your financial ledger, ensuring that every expense is tracked against the correct budget line in real time.',
+      'NEXO 4 ERP for Construction is designed for the field and the office. We link project milestones directly with your financial ledger, ensuring that every expense is tracked against the correct budget line in real time.',
     packages: [
       {
         name: 'Construction Edition Pro',
@@ -1019,7 +1019,7 @@ export const INDUSTRIES: Industry[] = [
       },
     ],
     solvesDescription:
-      'NEXO ERP provides the structural integrity and technical security that financial firms demand. By unifying loan processing, client relationship management, and institutional accounting, we create an immutable audit trail for every transaction.',
+      'NEXO 4 ERP provides the structural integrity and technical security that financial firms demand. By unifying loan processing, client relationship management, and institutional accounting, we create an immutable audit trail for every transaction.',
     packages: [
       {
         name: 'Finance Edition Essentials',
@@ -1133,7 +1133,7 @@ export const FEATURE_TABS: FeatureTab[] = [
     label: 'Financial Control',
     title: 'Master Your Finances',
     description:
-      'Gain complete visibility over your financial health with our comprehensive accounting suite. From automated bank reconciliation to complex tax handling, NEXO 4 keeps you audit-ready.',
+      'Gain complete visibility over your financial health with our comprehensive accounting suite. From automated bank reconciliation to complex tax handling, NEXO 4 ERP keeps you audit-ready.',
     image:
       'https://images.unsplash.com/photo-1554224155-6726b3ff858f?ixlib=rb-1.2.1&auto=format&fit=crop&w=1000&q=80',
     points: [
@@ -1240,7 +1240,7 @@ export const INTEGRATIONS: Integration[] = [
 
 export const PACKAGE_TIERS: PackageTier[] = [
   {
-    name: 'NEXO Edition: Essentials',
+    name: 'NEXO 4 ERP Edition: Essentials',
     category: 'ERP',
     description:
       'Empower small and medium enterprises with a robust, easy-to-implement ERP solution. Perfect for businesses looking to streamline operations without complexity.',
@@ -1256,7 +1256,7 @@ export const PACKAGE_TIERS: PackageTier[] = [
     ],
   },
   {
-    name: 'NEXO Edition: PRO',
+    name: 'NEXO 4 ERP Edition: PRO',
     category: 'ERP',
     isPopular: true,
     description:
@@ -1276,7 +1276,7 @@ export const PACKAGE_TIERS: PackageTier[] = [
     ],
   },
   {
-    name: 'NEXO Edition: ELITE',
+    name: 'NEXO 4 ERP Edition: ELITE',
     category: 'ERP',
     description:
       'The ultimate solution for large enterprises. Offers comprehensive customization, advanced AI-driven analytics, and dedicated support.',
@@ -1298,7 +1298,7 @@ export const PACKAGE_TIERS: PackageTier[] = [
     ],
   },
   {
-    name: 'NEXO Edition: HRMS Basic',
+    name: 'NEXO 4 ERP Edition: HRMS Basic',
     category: 'HRMS',
     description:
       'The ultimate HRMS solution for Small-Medium enterprises with biometric integration. Plug n play, zero customizations required.',
@@ -1311,7 +1311,7 @@ export const PACKAGE_TIERS: PackageTier[] = [
     ],
   },
   {
-    name: 'NEXO Edition: HRMS Elite',
+    name: 'NEXO 4 ERP Edition: HRMS Elite',
     category: 'HRMS',
     description:
       'Comprehensive HRMS for large enterprises. Features biometric integration, ESS App, and full Loan Management with ongoing customization.',
@@ -1377,9 +1377,9 @@ export const FAQS: FAQItem[] = [
       'Both are excellent open-source ERPs. ERPNext (Frappe) excels at manufacturing, NGO accounting, and deep customization without breaking upgrades. Odoo has a more polished UI and stronger POS and e-commerce modules. We implement both and recommend the right fit based on your industry and requirements.',
   },
   {
-    question: 'What is nexoERP?',
+    question: 'What is NEXO 4 ERP?',
     answer:
-      'nexoERP is our branded ERPNext implementation \u2014 Frappe ERPNext configured, customised, and optimised for Pakistani business workflows. You get the full power of open-source ERPNext (zero licensing fees) with our layer of industry-specific customizations, local compliance configurations, and dedicated support.',
+      'NEXO 4 ERP is our branded ERPNext implementation \u2014 Frappe ERPNext configured, customised, and optimised for Pakistani business workflows. You get the full power of open-source ERPNext (zero licensing fees) with our layer of industry-specific customizations, local compliance configurations, and dedicated support.',
   },
   {
     question: 'Do you provide post-implementation support?',
@@ -1402,7 +1402,7 @@ export const BLOG_POSTS: BlogPost[] = [
       'The 6 critical failure points, practical case studies from Pakistani enterprises, and the 5-question buyer checklist before hiring an ERP partner.',
     excerpt:
       'Discover why 70%+ of ERP rollouts fail in Pakistan. Learn the 6 key pitfalls to avoid and get our buyer checklist for seamless ERPNext adoption.',
-    author: 'NEXO ERP Advisory Team',
+    author: 'NEXO 4 ERP Advisory Team',
     authorRole: 'ERP Implementation Specialists',
     date: 'August 2026',
     image: '/the-most-common-failure-points.jpg',
@@ -1413,12 +1413,12 @@ export const BLOG_POSTS: BlogPost[] = [
       'Ask any business owner in Pakistan who has tried to implement an ERP system, and you will likely hear a familiar story: expensive software, months of operational disruption, a system that never fit the business, and a quiet return to Excel sheets and paper registers.\n\nThis outcome is not rare—it is the norm across local industries. The failure is rarely caused by software limitations; it stems from how implementations are executed.\n\nMost ERP vendors—and even some ERPNext implementation partners—approach rollouts backwards: install the software, run a generic demo, and expect the business to adapt to the system. A Pakistani company that has operated on paper registers, spreadsheets, and informal approvals for decades does not work like a standard silicon-valley template.',
     sections: [
       {
-        heading: 'Common Implementation Pitfalls vs. The NEXO ERP Approach',
+        heading: 'Common Implementation Pitfalls vs. The NEXO 4 ERP Approach',
         paragraphs: [
           'A side-by-side comparison of why traditional rollouts breakdown in Pakistan, and how our process protects your operational continuity.'
         ],
         table: {
-          headers: ['Common Pitfall in Pakistan', 'The NEXO ERP Approach'],
+          headers: ['Common Pitfall in Pakistan', 'The NEXO 4 ERP Approach'],
           rows: [
             ['Forcing generic, out-of-the-box templates', 'Mapping custom purchase-to-production workflows before configuration.'],
             ['Overlooking non-technical staff', 'Structured, hands-on user training delivered in Urdu and English.'],
@@ -1494,7 +1494,7 @@ export const BLOG_POSTS: BlogPost[] = [
     readTime: '5 min read',
     tags: ['ERPNext', 'Odoo', 'Comparison', 'Pakistan ERP', 'Open Source'],
     content:
-      'If you are evaluating ERP software for your business in Pakistan, you have almost certainly come across two names: ERPNext (by Frappe) and Odoo. Both are open-source, both are free at the core, and both have active communities and local implementors in Pakistan.\n\nChoosing between them is not about finding which software is "better" in the abstract—it is about determining which platform aligns with your industry, internal tech maturity, and budget for customizations and licensing.\n\nAt NEXO ERP, we implement both platforms. Here is our honest, vendor-neutral breakdown to help you make an informed decision.',
+      'If you are evaluating ERP software for your business in Pakistan, you have almost certainly come across two names: ERPNext (by Frappe) and Odoo. Both are open-source, both are free at the core, and both have active communities and local implementors in Pakistan.\n\nChoosing between them is not about finding which software is "better" in the abstract—it is about determining which platform aligns with your industry, internal tech maturity, and budget for customizations and licensing.\n\nAt NEXO 4 ERP, we implement both platforms. Here is our honest, vendor-neutral breakdown to help you make an informed decision.',
     sections: [
       {
         heading: 'Quick Comparison Matrix',
@@ -1502,7 +1502,7 @@ export const BLOG_POSTS: BlogPost[] = [
           'Key dimensions comparing ERPNext and Odoo for Pakistani enterprises:'
         ],
         table: {
-          headers: ['Factor', 'ERPNext (nexoERP)', 'Odoo'],
+          headers: ['Factor', 'ERPNext (NEXO 4 ERP)', 'Odoo'],
           rows: [
             ['Core Platform', 'Frappe ERPNext', 'Odoo Community / Enterprise'],
             ['Licensing Cost', '100% Free (Open Source)', 'Free Community / Paid Per-User Enterprise'],

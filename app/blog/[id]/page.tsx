@@ -35,7 +35,7 @@ export async function generateMetadata({
 
   if (!post) {
     return {
-      title: 'Post Not Found | NEXO ERP',
+      title: 'Post Not Found | NEXO 4 ERP',
       description: 'The requested blog post could not be found.',
     }
   }
@@ -48,14 +48,14 @@ export async function generateMetadata({
     : `/${post.image}`
 
   return {
-    title: `${post.title} | NEXO ERP`,
+    title: `${post.title} | NEXO 4 ERP`,
     description: post.excerpt,
     alternates: {
       canonical: url,
     },
     openGraph: {
-      siteName: 'NEXO ERP',
-      title: `${post.title} | NEXO ERP`,
+      siteName: 'NEXO 4 ERP',
+      title: `${post.title} | NEXO 4 ERP`,
       description: post.excerpt,
       url,
       type: 'article',
@@ -68,7 +68,7 @@ export async function generateMetadata({
     },
     twitter: {
       card: 'summary_large_image',
-      title: `${post.title} | NEXO ERP`,
+      title: `${post.title} | NEXO 4 ERP`,
       description: post.excerpt,
       images: [image],
     },
@@ -94,7 +94,7 @@ export default async function BlogPostPage({
     : `https://www.nexo4erp.com${post.image.startsWith('/') ? post.image : `/${post.image}`}`
 
   const whatsappUrl =
-    'https://wa.me/923329400079?text=Hello%2C%20I%20would%20like%20to%20inquire%20about%20NEXO%20ERP%20solutions.'
+    'https://wa.me/923329400079?text=Hello%2C%20I%20would%20like%20to%20inquire%20about%20NEXO%204%20ERP%20solutions.'
 
   return (
     <main className='relative z-10'>
@@ -114,7 +114,7 @@ export default async function BlogPostPage({
           },
           publisher: {
             '@type': 'Organization',
-            name: 'NEXO ERP',
+            name: 'NEXO 4 ERP',
             logo: {
               '@type': 'ImageObject',
               url: 'https://www.nexo4erp.com/Favicon.png',

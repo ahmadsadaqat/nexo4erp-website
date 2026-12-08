@@ -31,7 +31,7 @@ const serviceSchema = {
   name: 'Custom ERP Software Development in Pakistan',
   provider: {
     '@type': 'Organization',
-    name: 'NEXO ERP',
+    name: 'NEXO 4 ERP',
   },
   areaServed: 'Pakistan',
   serviceType: 'Custom ERP development, Frappe framework, bespoke modules, and system integration',
@@ -73,7 +73,7 @@ const faqSchema = {
 }
 
 export const metadata: Metadata = {
-  title: 'Custom ERP Software Development in Pakistan | NEXO ERP',
+  title: 'Custom ERP Software Development in Pakistan | NEXO 4 ERP',
   description:
     'Tailored custom ERP software engineered for Pakistani businesses. Custom Frappe doctypes, workflow automation, payment gateway & courier integrations with zero vendor lock-in.',
   alternates: {
@@ -81,9 +81,9 @@ export const metadata: Metadata = {
   },
   openGraph: {
     type: 'website',
-    siteName: 'NEXO ERP',
+    siteName: 'NEXO 4 ERP',
     images: [{ url: '/og-image.png' }],
-    title: 'Custom ERP Software Development in Pakistan | NEXO ERP',
+    title: 'Custom ERP Software Development in Pakistan | NEXO 4 ERP',
     description:
       'Tailored custom ERP software engineered for Pakistani businesses. Custom Frappe doctypes, workflow automation, payment gateway & courier integrations with zero vendor lock-in.',
     url: 'https://www.nexo4erp.com/services/custom-erp-software',

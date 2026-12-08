@@ -75,7 +75,7 @@ const Navbar: React.FC = () => {
         >
           <Image
             src='/nexoerp-black.svg'
-            alt='Nexo ERP'
+            alt='NEXO 4 ERP'
             width={160}
             height={60}
             sizes='(max-width: 768px) 120px, 160px'
@@ -87,7 +87,7 @@ const Navbar: React.FC = () => {
           />
           <Image
             src='/nexoerp-white.svg'
-            alt='Nexo ERP'
+            alt='NEXO 4 ERP'
             width={0}
             height={0}
             sizes='(max-width: 768px) 120px, 160px'
@@ -217,7 +217,7 @@ const Navbar: React.FC = () => {
           <>
             <Image
               src='/nexoerp-black.svg'
-              alt='Nexo ERP'
+              alt='NEXO 4 ERP'
               width={120}
               height={40}
               sizes='120px'
@@ -227,7 +227,7 @@ const Navbar: React.FC = () => {
             />
             <Image
               src='/nexoerp-white.svg'
-              alt='Nexo ERP'
+              alt='NEXO 4 ERP'
               width={120}
               height={40}
               sizes='120px'

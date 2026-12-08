@@ -17,6 +17,7 @@ import {
 } from 'lucide-react'
 import Link from 'next/link'
 import { useState } from 'react'
+import { sendContactEmail } from '@/lib/email'
 
 const CONTACT_INFO = [
   {
@@ -65,7 +66,7 @@ export default function ContactPage() {
   const [status, setStatus] = useState<'idle' | 'sending' | 'sent' | 'error'>(
     'idle',
   )
-  const whatsappLink = `https://wa.me/923329400079?text=${encodeURIComponent('Hello, I would like to chat on WhatsApp about NEXO ERP services.')}`
+  const whatsappLink = `https://wa.me/923329400079?text=${encodeURIComponent('Hello, I would like to chat on WhatsApp about NEXO 4 ERP services.')}`
 
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault()
@@ -77,9 +78,27 @@ export default function ContactPage() {
       lead_type: 'contact_form',
     })
 
-    // Dispatch the contact modal event as the backend is wired there
-    window.dispatchEvent(new Event('open-contact-modal'))
-    setStatus('idle')
+    const result = await sendContactEmail({
+      name: form.name,
+      email: form.email,
+      phone: form.whatsapp,
+      subject: `${form.service} inquiry${form.company ? ` from ${form.company}` : ''}`,
+      message: form.message,
+    })
+
+    if (result.success) {
+      setStatus('sent')
+      setForm({
+        name: '',
+        email: '',
+        company: '',
+        whatsapp: '',
+        service: 'ERPNext',
+        message: '',
+      })
+    } else {
+      setStatus('error')
+    }
   }
 
   return (
@@ -154,18 +173,16 @@ export default function ContactPage() {
               <div className='bg-gradient-to-br from-primary-600 to-primary-700 rounded-2xl p-6 text-white'>
                 <h3 className='font-bold text-lg mb-2'>Book a Free Demo</h3>
                 <p className='text-primary-100 text-sm mb-4'>
-                  See NEXO ERP live with a personalised walkthrough tailored to
+                  See NEXO 4 ERP live with a personalised walkthrough tailored to
                   your industry.
                 </p>
                 <div className='grid gap-3 sm:grid-cols-2'>
-                  <button
-                    onClick={() =>
-                      window.dispatchEvent(new Event('open-contact-modal'))
-                    }
-                    className='w-full py-3 bg-white text-primary-700 font-bold rounded-xl hover:bg-gray-50 transition-all duration-300'
+                  <Link
+                    href='/contact#contact-form'
+                    className='block w-full py-3 bg-white text-primary-700 font-bold rounded-xl hover:bg-gray-50 transition-all duration-300 text-center'
                   >
                     Schedule Demo
-                  </button>
+                  </Link>
                   <a
                     href={whatsappLink}
                     target='_blank'
@@ -181,7 +198,10 @@ export default function ContactPage() {
 
             {/* Right: Form */}
             <div className='lg:col-span-3'>
-              <div className='bg-white dark:bg-zinc-900 rounded-2xl border border-gray-100 dark:border-zinc-800 shadow-sm p-8'>
+              <div
+                id='contact-form'
+                className='bg-white dark:bg-zinc-900 rounded-2xl border border-gray-100 dark:border-zinc-800 shadow-sm p-8 scroll-mt-28'
+              >
                 <h2 className='text-xl font-bold text-gray-900 dark:text-white mb-6'>
                   Send Us a Message
                 </h2>
@@ -289,11 +309,22 @@ export default function ContactPage() {
                   </div>
                   <button
                     type='submit'
+                    disabled={status === 'sending'}
                     className='w-full flex items-center justify-center gap-2 py-4 bg-zinc-950 text-white hover:bg-zinc-900 dark:bg-white dark:text-zinc-950 dark:hover:bg-zinc-100 font-bold rounded-xl shadow-xl dark:shadow-white/10 transition-all duration-300 hover:-translate-y-0.5 text-sm'
                   >
                     <Send className='w-4 h-4' />
-                    Send Message
+                    {status === 'sending' ? 'Sending...' : 'Send Message'}
                   </button>
+                  {status === 'sent' && (
+                    <p className='text-sm font-medium text-emerald-600 dark:text-emerald-400 text-center'>
+                      Thanks! Your message has been sent successfully.
+                    </p>
+                  )}
+                  {status === 'error' && (
+                    <p className='text-sm font-medium text-red-600 dark:text-red-400 text-center'>
+                      We could not send your message. Please try again or contact us on WhatsApp.
+                    </p>
+                  )}
                   <a
                     href={whatsappLink}
                     target='_blank'

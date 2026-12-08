@@ -25,7 +25,7 @@ const footerLinks: FooterSection[] = [
       { title: 'Solutions', href: '/#solutions' },
       { title: 'Features', href: '/features' },
       { title: 'Industries', href: '/industries' },
-      { title: 'NEXO Editions', href: '/pricing' },
+      { title: 'NEXO 4 ERP Editions', href: '/pricing' },
       { title: 'About', href: '/about' },
     ],
   },
@@ -71,7 +71,7 @@ export function Footer() {
         <AnimatedContainer className='space-y-4'>
           <Image
             src='/nexoerp-white.svg'
-            alt='Nexo ERP'
+            alt='NEXO 4 ERP'
             width={200}
             height={200}
             style={{ width: 'auto', height: 'auto' }}
@@ -83,7 +83,7 @@ export function Footer() {
             frictionless digital commerce.
           </p>
           <p className='text-muted-foreground text-sm'>
-            © {new Date().getFullYear()} NEXO ERP. All rights reserved.
+            © {new Date().getFullYear()} NEXO 4 ERP. All rights reserved.
           </p>
         </AnimatedContainer>
 

@@ -1,6 +1,7 @@
 'use client'
 
 import React, { useState } from 'react';
+import Link from 'next/link';
 import { SOLUTIONS_CONTENT, TRANSLATIONS, TRUST_POINTS } from '@/lib/constants';
 import { ArrowRight, CheckCircle2, Code, Database, Smartphone, Cloud } from 'lucide-react';
 import ScrollReveal from '@/components/ScrollReveal';
@@ -15,11 +16,6 @@ const Solutions = () => {
     if (element) {
       element.scrollIntoView({ behavior: 'smooth' });
     }
-  };
-
-  const openModal = (e: React.MouseEvent) => {
-    e.preventDefault();
-    window.dispatchEvent(new Event('open-contact-modal'));
   };
 
   const handleCardClick = (id: string) => {
@@ -118,7 +114,7 @@ const Solutions = () => {
                       <div>
                           <h4 className="text-xl font-bold text-gray-900 dark:text-white mb-2">Centralized Data Core</h4>
                           <p className="text-gray-600 dark:text-gray-400 leading-relaxed">
-                              At the heart of NEXO 4 is a robust database architecture that eliminates data silos. Whether a sale happens online, in-store, or via a mobile agent, the inventory update propagates instantly across the entire ecosystem.
+                              At the heart of NEXO 4 ERP is a robust database architecture that eliminates data silos. Whether a sale happens online, in-store, or via a mobile agent, the inventory update propagates instantly across the entire ecosystem.
                           </p>
                       </div>
                   </div>
@@ -138,13 +134,12 @@ const Solutions = () => {
                   </div>
                    
                    <div className="pt-4">
-                       <a 
-                        href="#" 
-                        onClick={openModal}
+                       <Link
+                        href="/contact"
                         className="inline-flex items-center px-8 py-3 bg-zinc-950 text-white hover:bg-zinc-900 dark:bg-white dark:text-zinc-950 dark:hover:bg-zinc-100 font-bold rounded-xl shadow-xl dark:shadow-white/10 transition-all duration-300 transform hover:-translate-y-1"
                        >
                           Consult an Architect <ArrowRight className="mx-2 w-4 h-4"/>
-                       </a>
+                       </Link>
                    </div>
               </div>
             </ScrollReveal>

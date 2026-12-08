@@ -2,6 +2,7 @@
 
 
 import React from 'react';
+import Link from 'next/link';
 import { Check } from 'lucide-react';
 // Fix: Import PACKAGE_TIERS as PRICING_TIERS is not defined in constants.tsx
 import { PACKAGE_TIERS, TRANSLATIONS } from '@/lib/constants';
@@ -10,11 +11,6 @@ import ScrollReveal from '@/components/ScrollReveal';
 const Pricing: React.FC = () => {
   const t = TRANSLATIONS.en;
   
-  const openModal = (e: React.MouseEvent) => {
-    e.preventDefault();
-    window.dispatchEvent(new Event('open-contact-modal'));
-  };
-
   // Fix: Filter to show only ERP category tiers for general pricing overview
   const erpTiers = PACKAGE_TIERS.filter(tier => tier.category === 'ERP');
 
@@ -64,9 +60,8 @@ const Pricing: React.FC = () => {
                     ))}
                   </ul>
 
-                  <a
-                    href="#"
-                    onClick={openModal}
+                  <Link
+                    href="/contact"
                     className={`block w-full text-center py-3 rounded-xl font-bold transition-all duration-300 transform hover:-translate-y-1 cursor-pointer ${
                       tier.isPopular 
                           ? 'bg-zinc-950 text-white hover:bg-zinc-900 dark:bg-white dark:text-zinc-950 dark:hover:bg-zinc-100 shadow-xl dark:shadow-white/10' 
@@ -74,7 +69,7 @@ const Pricing: React.FC = () => {
                     }`}
                   >
                     Get a Custom Quote
-                  </a>
+                  </Link>
                 </div>
               </div>
             </ScrollReveal>

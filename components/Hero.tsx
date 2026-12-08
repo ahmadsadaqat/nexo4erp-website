@@ -1,23 +1,13 @@
 'use client'
 
 import React from 'react'
+import Link from 'next/link'
 import { ChevronRight } from 'lucide-react'
 
 import { TRANSLATIONS } from '@/lib/constants'
 import Dashboard from './Dashboard'
 
 const Hero = () => {
-  const openModal = (e: React.MouseEvent) => {
-    e.preventDefault()
-    window.dispatchEvent(
-      new CustomEvent('open-contact-modal', {
-        detail: {
-          subject: 'Free Demo Request',
-        },
-      }),
-    )
-  }
-
   const t = TRANSLATIONS.en
 
   return (
@@ -36,15 +26,14 @@ const Hero = () => {
           </p>
 
           <div className='flex flex-col sm:flex-row items-center justify-center gap-4'>
-            <a
-              href='#'
-              onClick={openModal}
+            <Link
+              href='/contact'
               style={{ width: 'auto' }}
               className='w-full sm:w-auto px-10 py-5 bg-primary hover:bg-[#366872] text-white text-xl font-bold rounded-xl shadow-xl hover:shadow-2xl hover:shadow-primary/50 transition duration-300 transform hover:-translate-y-1 flex items-center justify-center gap-3'
             >
               {t.demo}
               <ChevronRight className='w-6 h-6' />
-            </a>
+            </Link>
           </div>
         </div>
         <div className='mt-16 max-w-5xl mx-auto rounded-2xl overflow-hidden border border-gray-200 dark:border-zinc-800 shadow-2xl'>
