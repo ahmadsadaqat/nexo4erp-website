@@ -19,14 +19,21 @@ export default function InquiryForm() {
     const values = new FormData(form)
     const field = (name: string) => String(values.get(name) ?? '').trim()
     const company = field('company')
+    const service = field('service')
     setStatus('sending')
 
     const result = await sendContactEmail({
       name: field('name'),
       email: field('email'),
       phone: field('whatsapp'),
-      subject: `${field('service')} inquiry${company ? ' from ' + company : ''}`,
-      message: field('message'),
+      subject: `${service} inquiry${company ? ' from ' + company : ''}`,
+      // The inbox template displays the message but omits the subject.
+      message: [
+        `Service: ${service}`,
+        ...(company ? [`Company: ${company}`] : []),
+        '',
+        field('message'),
+      ].join('\n'),
     })
 
     if (!result.success) {
