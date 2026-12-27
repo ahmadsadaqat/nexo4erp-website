@@ -1,3 +1,4 @@
+import { pageMetadata } from '@/lib/pageMetadata'
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import { notFound } from 'next/navigation'
@@ -44,13 +45,7 @@ export async function generateMetadata({
     }
   }
 
-  return {
-    title: city.title,
-    description: city.description,
-    alternates: {
-      canonical: `https://www.nexo4erp.com/locations/${resolvedParams.city}`,
-    },
-  }
+  return pageMetadata(`/locations/${resolvedParams.city}`, city.title, city.description)
 }
 
 export function generateStaticParams() {

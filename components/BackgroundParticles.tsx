@@ -14,7 +14,7 @@ const BackgroundParticles: React.FC = () => {
 
     let animationFrameId: number;
     let particles: Particle[] = [];
-    let mouse = { x: -1000, y: -1000 };
+    const mouse = { x: -1000, y: -1000 };
     
     // Updated color per user request: #42808b
     const colors = ['#42808b'];

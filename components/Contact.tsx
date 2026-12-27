@@ -1,6 +1,6 @@
 'use client'
 
-import React, { useState, useEffect } from 'react'
+import React, { useState } from 'react'
 import {
   Mail,
   Phone,
@@ -15,7 +15,6 @@ import { TRANSLATIONS } from '@/lib/constants'
 import { sendContactEmail } from '@/lib/email' // Import the new service
 
 const Contact: React.FC = () => {
-  const [isMounted, setIsMounted] = useState(false)
   const [formState, setFormState] = useState({
     name: '',
     email: '',
@@ -25,9 +24,6 @@ const Contact: React.FC = () => {
   const [isSubmitting, setIsSubmitting] = useState(false)
   const [isSuccess, setIsSuccess] = useState(false)
 
-  useEffect(() => {
-    setIsMounted(true)
-  }, [])
 
   const t = TRANSLATIONS.en
 

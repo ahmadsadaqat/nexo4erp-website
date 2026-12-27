@@ -1,5 +1,5 @@
+import { pageMetadata } from '@/lib/pageMetadata'
 import Link from 'next/link'
-import type { Metadata } from 'next'
 
 const CITIES = [
   {
@@ -22,14 +22,11 @@ const CITIES = [
   },
 ]
 
-export const metadata: Metadata = {
-  title: 'ERP Services Locations in Pakistan | NEXO 4 ERP',
-  description:
-    'Find ERPNext and Odoo services by city across Pakistan, including Lahore, Karachi, and Islamabad.',
-  alternates: {
-    canonical: 'https://www.nexo4erp.com/locations',
-  },
-}
+export const metadata = pageMetadata(
+  '/locations',
+  'ERP Services Locations in Pakistan | NEXO 4 ERP',
+  'Find ERPNext and Odoo services by city across Pakistan, including Lahore, Karachi, and Islamabad.',
+)
 
 export default function LocationsPage() {
   return (

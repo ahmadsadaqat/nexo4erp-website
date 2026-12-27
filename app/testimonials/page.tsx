@@ -1,6 +1,7 @@
 'use client'
 
-import { TESTIMONIALS } from '@/lib/constants'
+import { services } from '@/lib/services'
+import { INDUSTRIES, BUSINESSES_SERVED, CLIENT_RETENTION_PERCENT, TESTIMONIALS } from '@/lib/constants'
 import { ArrowLeft, Quote, Star } from 'lucide-react'
 import Link from 'next/link'
 
@@ -8,7 +9,7 @@ export default function TestimonialsPage() {
   return (
     <main className='relative z-10'>
       {/* Hero */}
-      <section className='pt-32 pb-16 lg:pt-40 lg:pb-20 relative overflow-hidden'>
+      <section className='nx-mast pt-32 pb-16 lg:pt-40 lg:pb-20 relative overflow-hidden'>
         <div className='absolute inset-0 pointer-events-none'>
           <div className='absolute top-0 left-1/2 -translate-x-1/2 w-[900px] h-[500px] bg-[radial-gradient(ellipse_at_top,_var(--tw-gradient-stops))] from-primary-500/15 via-transparent to-transparent' />
         </div>
@@ -42,10 +43,10 @@ export default function TestimonialsPage() {
         <div className='max-w-5xl mx-auto px-4'>
           <div className='grid grid-cols-2 md:grid-cols-4 gap-8 text-center'>
             {[
-              { value: '500+', label: 'Businesses Served' },
-              { value: '98%', label: 'Client Retention Rate' },
-              { value: '40%', label: 'Avg. Efficiency Gain' },
-              { value: '9+', label: 'Industries Covered' },
+              { value: `${BUSINESSES_SERVED}+`, label: 'Businesses Served' },
+              { value: `${CLIENT_RETENTION_PERCENT}%`, label: 'Client Retention Rate' },
+              { value: services.length, label: 'Services' },
+              { value: INDUSTRIES.length, label: 'Industries Covered' },
             ].map((stat) => (
               <div key={stat.label}>
                 <div className='text-3xl md:text-4xl font-bold text-white mb-1'>

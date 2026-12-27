@@ -1,8 +1,11 @@
+import type { CSSProperties } from 'react'
+import Image from 'next/image'
 import Link from 'next/link'
-import { Check, ChevronRight, Users, MapPin, Clock, Shield } from 'lucide-react'
-import { ArrowLeft } from 'lucide-react'
-import { TRUST_POINTS } from '@/lib/constants'
+import { Check, ArrowRight, Users, MapPin, Clock, Shield } from 'lucide-react'
+import { BUSINESSES_SERVED, CLIENT_RETENTION_PERCENT, TRUST_POINTS } from '@/lib/constants'
 import OpenContactButton from '@/components/OpenContactButton'
+import AboutPanel from './AboutPanel'
+import AboutNumbers from './AboutNumbers'
 
 const DIFFERENTIATORS = [
   {
@@ -56,34 +59,57 @@ const TEAM = [
   },
 ]
 
+const figures = [
+  { value: 5, suffix: '+', label: 'Years of ERP experience' },
+  { value: BUSINESSES_SERVED, suffix: '+', label: 'Businesses served' },
+  { value: CLIENT_RETENTION_PERCENT, suffix: '%', label: 'Client retention' },
+  { value: TEAM.length, suffix: '', label: 'Specialists on our team' },
+]
+
+const statement = [
+  'We start with the people who take orders, check stock and run payroll.',
+  'Then we build the system around the way they work.',
+]
+const wordCount = statement.join(' ').split(' ').length
+
+function AboutHero() {
+  let index = 0
+  return (
+    <section data-nx-scroll="" className='nx-about' aria-labelledby='about-heading'>
+      <AboutPanel>
+        <div className='nx-about-tilt'>
+          <div className='nx-about-intro'>
+            <div>
+              <p className='nx-label'>About NEXO 4 ERP</p>
+              <h1 id='about-heading'>ERPNext &amp; Odoo<br />specialists<br /><span>in Pakistan.</span></h1>
+            </div>
+            <Link className='nx-btn' href='/contact'>Get in touch <ArrowRight size={17} /></Link>
+          </div>
+        </div>
+        <div className='nx-about-photo'>
+          <Image src='/nexo-boardroom.webp' alt='' fill unoptimized preload />
+        </div>
+        <div className='nx-about-message'>
+          <p className='nx-label'>Our approach</p>
+          {statement.map(line => (
+            <p key={line}>
+              {line.split(' ').map(word => {
+                const start = 38 + 47 * index++ / (wordCount - 1)
+                return <span key={index} style={{ '--start': start + '%' } as CSSProperties}>{word} </span>
+              })}
+            </p>
+          ))}
+        </div>
+      </AboutPanel>
+    </section>
+  )
+}
+
 export default function AboutContent() {
   return (
     <main className='relative z-10'>
-      {/* Hero */}
-      <section className='pt-32 pb-16 lg:pt-40 lg:pb-20 relative overflow-hidden'>
-        <div className='absolute inset-0 pointer-events-none'>
-          <div className='absolute top-0 left-1/2 -translate-x-1/2 w-[900px] h-[500px] bg-[radial-gradient(ellipse_at_top,_var(--tw-gradient-stops))] from-primary-500/15 via-transparent to-transparent' />
-        </div>
-        <div className='max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10'>
-          <Link
-            href='/'
-            className='inline-flex items-center text-primary-600 dark:text-primary-400 hover:text-primary-500 mb-10 text-sm font-semibold'
-          >
-            <ArrowLeft className='w-4 h-4 mr-2' /> Back to Home
-          </Link>
-          <div className='text-center max-w-4xl mx-auto'>
-            <h2 className='text-primary-600 dark:text-primary-400 font-semibold tracking-wide uppercase text-sm mb-3'>
-              About NEXO 4 ERP
-            </h2>
-            <h1 className='text-4xl md:text-6xl font-bold text-gray-900 dark:text-white mb-6'>
-              Pakistan&apos;s ERPNext & Odoo{' '}
-              <span className='text-primary-600 dark:text-primary-400'>
-                Implementation Specialists
-              </span>
-            </h1>
-          </div>
-        </div>
-      </section>
+      <AboutHero />
+      <AboutNumbers figures={figures} />
 
       {/* Our Story */}
       <section className='py-16 bg-white dark:bg-zinc-950'>

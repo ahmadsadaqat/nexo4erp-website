@@ -1,7 +1,6 @@
 'use client'
 
 import React from 'react'
-import Image from 'next/image'
 import { Quote, ArrowRight, Star } from 'lucide-react' // Added Star
 import { TRANSLATIONS } from '@/lib/constants'
 import ScrollReveal from '@/components/ScrollReveal'
@@ -58,7 +57,7 @@ const Testimonials: React.FC<TestimonialsProps> = ({
 
                 <div className='mb-6 flex-grow relative z-10'>
                   <p className='text-gray-600 dark:text-gray-300 italic text-lg leading-relaxed'>
-                    "{testimonial.quote}"
+                    “{testimonial.quote}”
                   </p>
                 </div>
 

@@ -2,7 +2,7 @@
 import React from 'react'
 import type { ComponentProps, ReactNode } from 'react'
 import { motion, useReducedMotion } from 'framer-motion'
-import { InstagramIcon, LinkedinIcon, Settings } from 'lucide-react'
+import { InstagramIcon, LinkedinIcon } from 'lucide-react'
 import Image from 'next/image'
 import Link from 'next/link'
 

@@ -45,7 +45,6 @@ const BlogPage: React.FC<BlogPageProps> = ({
 
   useEffect(() => {
     window.scrollTo({ top: 0, behavior: 'smooth' })
-    setScrollProgress(0)
   }, [selectedPost])
 
   const handleShare = async () => {
@@ -64,7 +63,7 @@ const BlogPage: React.FC<BlogPageProps> = ({
       } else {
         throw new Error('Web Share API not supported')
       }
-    } catch (err) {
+    } catch {
       try {
         // Fallback for desktop/unsupported browsers: Copy specific link to clipboard
         await navigator.clipboard.writeText(shareUrl)

@@ -13,7 +13,7 @@ export default function PricingPage() {
   return (
     <main className='relative z-10'>
       {/* Hero */}
-      <section className='pt-32 pb-16 lg:pt-40 lg:pb-20 relative overflow-hidden'>
+      <section className='nx-mast pt-32 pb-16 lg:pt-40 lg:pb-20 relative overflow-hidden'>
         <div className='absolute inset-0 pointer-events-none'>
           <div className='absolute top-0 left-1/2 -translate-x-1/2 w-[900px] h-[500px] bg-[radial-gradient(ellipse_at_top,_var(--tw-gradient-stops))] from-primary-500/15 via-transparent to-transparent' />
         </div>
@@ -114,7 +114,7 @@ export default function PricingPage() {
           </div>
 
           {/* HRMS Tiers */}
-          <h3 className='text-sm font-bold uppercase tracking-widest text-gray-500 dark:text-gray-400 text-center mb-10'>
+          <h3 id='hrms' className='scroll-mt-28 text-sm font-bold uppercase tracking-widest text-gray-500 dark:text-gray-400 text-center mb-10'>
             HRMS Editions
           </h3>
           <div className='grid grid-cols-1 md:grid-cols-2 gap-8 max-w-3xl mx-auto'>

@@ -100,9 +100,8 @@ const ContentManager: React.FC<ContentManagerProps> = ({
       reader.onloadend = async () => {
         const base64String = reader.result as string
         const compressed = await compressImage(base64String)
-        type === 'blog'
-          ? setNewBlog((prev) => ({ ...prev, image: compressed }))
-          : setNewTestimonial((prev) => ({ ...prev, image: compressed }))
+        if (type === 'blog') setNewBlog(prev => ({ ...prev, image: compressed }))
+        else setNewTestimonial(prev => ({ ...prev, image: compressed }))
       }
       reader.readAsDataURL(file)
     }
@@ -211,21 +210,20 @@ const ContentManager: React.FC<ContentManagerProps> = ({
     const { error } = await supabase.from(table).delete().eq('id', id)
     if (error) alert('Delete Failed: ' + error.message)
     else {
-      table === 'blogs'
-        ? setBlogs(blogs.filter((b) => b.id !== id))
-        : setTestimonials(testimonials.filter((t) => t.id !== id))
+      if (table === 'blogs') setBlogs(blogs.filter(b => b.id !== id))
+      else setTestimonials(testimonials.filter(t => t.id !== id))
     }
   }
 
-  const handleEditClick = (item: any, type: 'blog' | 'testimonial') => {
-    setEditingId(item.id)
+  const handleEditClick = (...[item, type]: [BlogPost, 'blog'] | [Testimonial, 'testimonial']) => {
+    setEditingId(item.id ?? null)
     if (type === 'blog') {
       setActiveTab('blogs')
       setNewBlog({
         title: item.title,
         author: item.author,
         category: item.category,
-        image: item.image,
+        image: item.image ?? '',
         content: item.content,
       })
     } else {
@@ -235,7 +233,7 @@ const ContentManager: React.FC<ContentManagerProps> = ({
         role: item.role,
         quote: item.quote,
         rating: item.rating || 5,
-        image: item.image,
+        image: item.image ?? '',
       })
     }
     window.scrollTo({ top: 0, behavior: 'smooth' })

@@ -1,5 +1,5 @@
 import Link from 'next/link'
-import { ArrowLeft, Home, Search } from 'lucide-react'
+import { Home, Search } from 'lucide-react'
 import type { Metadata } from 'next'
 
 export const metadata: Metadata = {

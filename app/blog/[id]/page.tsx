@@ -13,8 +13,6 @@ import {
   AlertTriangle,
   Info,
   Check,
-  ChevronRight,
-  PhoneCall,
   MessageSquare,
 } from 'lucide-react'
 import JsonLd from '@/components/JsonLd'
@@ -106,8 +104,9 @@ export default async function BlogPostPage({
           headline: post.title,
           description: post.excerpt,
           image: [imageUrl],
-          datePublished: '2025-01-01T00:00:00+05:00',
-          dateModified: '2026-08-29T00:00:00+05:00',
+          datePublished: post.date.includes(',')
+            ? new Date(post.date + ' UTC').toISOString().slice(0, 10)
+            : undefined,
           author: {
             '@type': 'Person',
             name: post.author,

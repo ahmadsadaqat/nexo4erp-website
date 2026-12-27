@@ -40,7 +40,7 @@ const ScrollReveal: React.FC<ScrollRevealProps> = ({
     }
 
     return () => {
-      if (ref.current) observer.unobserve(ref.current)
+      observer.disconnect()
     }
   }, [])
 

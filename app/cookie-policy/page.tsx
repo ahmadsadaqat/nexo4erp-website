@@ -15,11 +15,11 @@ export default function CookiePolicyPage() {
         >
           <h1 className="text-4xl md:text-5xl font-bold mb-8 text-slate-900 dark:text-white">Cookie Policy</h1>
           <div className="prose prose-lg dark:prose-invert max-w-none text-slate-600 dark:text-slate-300">
-            <p className="mb-4 text-sm text-muted-foreground" suppressHydrationWarning>Last updated: {new Date().toLocaleDateString()}</p>
+            <p className="mb-4 text-sm text-muted-foreground">August 19, 2026</p>
 
             <h2 className="text-2xl font-semibold mt-8 mb-4 text-slate-900 dark:text-white">1. What Are Cookies</h2>
             <p>
-              As is common practice with almost all professional websites, this site uses cookies, which are tiny files that are downloaded to your computer, to improve your experience. This page describes what information they gather, how we use it and why we sometimes need to store these cookies. We will also share how you can prevent these cookies from being stored however this may downgrade or 'break' certain elements of the sites functionality.
+              As is common practice with almost all professional websites, this site uses cookies, which are tiny files that are downloaded to your computer, to improve your experience. This page describes what information they gather, how we use it and why we sometimes need to store these cookies. We will also share how you can prevent these cookies from being stored however this may downgrade or break certain elements of the sites functionality.
             </p>
 
             <h2 className="text-2xl font-semibold mt-8 mb-4 text-slate-900 dark:text-white">2. How We Use Cookies</h2>
@@ -48,7 +48,7 @@ export default function CookiePolicyPage() {
 
             <h2 className="text-2xl font-semibold mt-8 mb-4 text-slate-900 dark:text-white">6. More Information</h2>
             <p>
-              Hopefully that has clarified things for you and as was previously mentioned if there is something that you aren't sure whether you need or not it's usually safer to leave cookies enabled in case it does interact with one of the features you use on our site.
+              Hopefully that has clarified things for you and as was previously mentioned if there is something that you aren&apos;t sure whether you need or not it&apos;s usually safer to leave cookies enabled in case it does interact with one of the features you use on our site.
             </p>
             <p className="mt-4">
               If you are still looking for more information then you can contact us through our preferred contact method:

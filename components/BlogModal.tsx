@@ -2,7 +2,7 @@
 
 import React, { useEffect, useState } from 'react'
 import Image from 'next/image'
-import { X, Calendar, Clock, User, Tag } from 'lucide-react'
+import { X, Calendar, Clock, User } from 'lucide-react'
 import { BlogPost } from '@/lib/types'
 
 interface BlogModalProps {
@@ -15,20 +15,20 @@ const BlogModal: React.FC<BlogModalProps> = ({ post, isOpen, onClose }) => {
   const [isVisible, setIsVisible] = useState(false)
 
   useEffect(() => {
-    if (isOpen) {
-      document.body.style.overflow = 'hidden'
-      // Small delay for animation
-      setTimeout(() => setIsVisible(true), 10)
-    } else {
-      setIsVisible(false)
-      const timer = setTimeout(() => {
-        document.body.style.overflow = 'auto'
-      }, 300)
-      return () => clearTimeout(timer)
+    if (!isOpen) return
+    const overflow = document.body.style.overflow
+    document.body.style.overflow = 'hidden'
+    const frame = requestAnimationFrame(() => setIsVisible(true))
+    return () => {
+      cancelAnimationFrame(frame)
+      document.body.style.overflow = overflow
     }
   }, [isOpen])
 
-  if (!isOpen && !isVisible) return null
+  if (!isOpen) {
+    if (isVisible) setIsVisible(false)
+    return null
+  }
 
   return (
     <div

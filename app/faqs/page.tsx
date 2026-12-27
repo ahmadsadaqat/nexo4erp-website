@@ -41,7 +41,7 @@ export default function FAQsPage() {
   return (
     <main className='relative z-10'>
       {/* Hero */}
-      <section className='pt-32 pb-16 lg:pt-40 lg:pb-20 relative overflow-hidden'>
+      <section className='nx-mast pt-32 pb-16 lg:pt-40 lg:pb-20 relative overflow-hidden'>
         <div className='absolute inset-0 pointer-events-none'>
           <div className='absolute top-0 left-1/2 -translate-x-1/2 w-[900px] h-[500px] bg-[radial-gradient(ellipse_at_top,_var(--tw-gradient-stops))] from-primary-500/15 via-transparent to-transparent' />
         </div>

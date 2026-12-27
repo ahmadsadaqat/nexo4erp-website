@@ -4,6 +4,11 @@ import { BLOG_POSTS, INDUSTRIES } from '@/lib/constants'
 const staticRoutes = [
   '/',
   '/about',
+  '/industries',
+  '/services',
+  '/services/odoo',
+  '/services/websites-ecommerce',
+  '/services/integrations',
   '/blog',
   '/careers',
   '/contact',

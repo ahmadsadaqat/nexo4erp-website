@@ -1,5 +1,7 @@
 'use client'
 
+import { trackConversion } from '@/lib/conversions'
+
 import type * as React from 'react'
 import { useState } from 'react'
 import { cn } from '@/lib/utils'
@@ -16,12 +18,6 @@ import { Input } from '@/components/ui/input'
 import { Textarea } from '@/components/ui/textarea'
 import { Label } from '@/components/ui/label'
 
-declare global {
-  interface Window {
-    dataLayer: Record<string, unknown>[]
-  }
-}
-
 type Status = 'idle' | 'submitting' | 'success' | 'error'
 
 export function ContactForm() {
@@ -33,7 +29,8 @@ export function ContactForm() {
     setError(null)
     setStatus('submitting')
 
-    const formData = new FormData(e.currentTarget)
+    const form = e.currentTarget
+    const formData = new FormData(form)
     const payload = {
       name: String(formData.get('name') || '').trim(),
       email: String(formData.get('email') || '').trim(),
@@ -53,16 +50,9 @@ export function ContactForm() {
         throw new Error(data?.error || 'Something went wrong.')
       }
 
-      // Tell Google Tag Manager that a lead was successfully submitted
-      window.dataLayer = window.dataLayer || []
-
-      window.dataLayer.push({
-        event: 'generate_lead',
-        lead_type: 'contact_form',
-      })
-
+      trackConversion('generate_lead', { lead_type: 'contact_form' })
       setStatus('success')
-      e.currentTarget.reset()
+      form.reset()
     } catch (err: unknown) {
       setError(err instanceof Error ? err.message : 'Unable to send message.')
       setStatus('error')

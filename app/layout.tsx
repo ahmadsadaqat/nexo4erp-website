@@ -1,29 +1,24 @@
 import type React from 'react'
 import type { Metadata } from 'next'
-import { Inter } from 'next/font/google'
+import { GeistSans } from 'geist/font/sans'
 import Script from 'next/script'
 import './globals.css'
+import './showcase.css'
 import { ThemeProvider } from '@/components/theme-provider'
 import { SpeedInsights } from '@vercel/speed-insights/next'
 import Navbar from '@/components/Navbar'
 import Footer from '@/components/Footer'
 import WhatsAppButton from '@/components/WhatsAppButton'
 import JsonLd from '@/components/JsonLd'
-import BackgroundParticles from '@/components/BackgroundParticles'
-
-const inter = Inter({
-  subsets: ['latin'],
-  display: 'swap',
-  variable: '--font-inter',
-})
+import MobileMotion from '@/components/showcase/MobileMotion'
 
 const organizationSchema = {
   '@context': 'https://schema.org',
   '@type': 'Organization',
   name: 'NEXO 4 ERP',
   url: 'https://www.nexo4erp.com',
-  logo: 'https://www.nexo4erp.com/LOGO.png',
-  sameAs: ['https://www.linkedin.com'],
+  logo: 'https://www.nexo4erp.com/nexoerp-black.svg',
+  sameAs: ['https://www.linkedin.com/company/nexo4erp'],
 }
 
 const localBusinessSchema = {
@@ -122,7 +117,7 @@ export default function RootLayout({
   return (
     <html
       lang='en'
-      className={`${inter.variable} antialiased`}
+      className={`${GeistSans.variable} antialiased`}
       suppressHydrationWarning
       style={{ scrollPaddingTop: '100px' }}
       data-scroll-behavior='smooth'
@@ -133,56 +128,44 @@ export default function RootLayout({
         className='bg-gray-50 dark:bg-black text-gray-900 dark:text-gray-100 transition-colors duration-300'
         suppressHydrationWarning
       >
-        {/* Google Tag Manager (noscript) */}
-        <noscript>
-          <iframe
-            src='https://www.googletagmanager.com/ns.html?id=GTM-MJKMTNHK'
-            height='0'
-            width='0'
-            style={{
-              display: 'none',
-              visibility: 'hidden',
-            }}
-          />
-        </noscript>
         <ThemeProvider
           attribute='class'
-          defaultTheme='dark'
+          defaultTheme='light'
           enableSystem
           disableTransitionOnChange
         >
           <JsonLd data={[organizationSchema, localBusinessSchema]} />
-          <BackgroundParticles />
           <Navbar />
           <SpeedInsights />
-          <WhatsAppButton />
           {children}
+          <MobileMotion />
           <Footer />
+          <WhatsAppButton floating />
 
-          {/* Google Tag Manager */}
-          <Script id='google-tag-manager' strategy='afterInteractive'>
-            {`
-          (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
-          new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
-          j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
-          'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
-          })(window,document,'script','dataLayer','GTM-MJKMTNHK');
-        `}
-          </Script>
-
-          {/* Google Tag Manager - Offloaded from the critical loading path */}
-          <Script
-            src='https://www.googletagmanager.com/gtag/js?id=G-S7EJWDBPFR'
-            strategy='afterInteractive' // Loads immediately after page becomes interactive
-          />
-          <Script id='google-analytics' strategy='afterInteractive'>
-            {`
+          {process.env.NODE_ENV === 'production' && (
+            <>
+              <Script id="nexo-analytics" strategy="afterInteractive">{`
                 window.dataLayer = window.dataLayer || [];
-                function gtag(){dataLayer.push(arguments);}
+                window.gtag = function(){ window.dataLayer.push(arguments); };
                 gtag('js', new Date());
                 gtag('config', 'G-S7EJWDBPFR');
-              `}
-          </Script>
+                if (!window.fbq) {
+                  const pixel = window.fbq = window._fbq = function() {
+                    if (pixel.callMethod) pixel.callMethod.apply(pixel, arguments);
+                    else pixel.queue.push(arguments);
+                  };
+                  pixel.push = pixel;
+                  pixel.loaded = true;
+                  pixel.version = '2.0';
+                  pixel.queue = [];
+                  pixel('init', '4266915370195727');
+                  pixel('track', 'PageView');
+                }
+              `}</Script>
+              <Script src="https://www.googletagmanager.com/gtag/js?id=G-S7EJWDBPFR" strategy="lazyOnload" />
+              <Script src="https://connect.facebook.net/en_US/fbevents.js" strategy="lazyOnload" />
+            </>
+          )}
         </ThemeProvider>
       </body>
     </html>

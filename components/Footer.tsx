@@ -5,12 +5,13 @@ import { Linkedin, Instagram } from 'lucide-react'
 import { SOCIALS, TRANSLATIONS } from '@/lib/constants'
 import Link from 'next/link'
 import Image from 'next/image'
+import WhatsAppButton from './WhatsAppButton'
 
 const Footer: React.FC = () => {
   const t = TRANSLATIONS.en
 
   return (
-    <footer className='bg-gray-900 dark:bg-black text-white pt-20 pb-10 border-t border-transparent dark:border-zinc-900'>
+    <footer data-paper className='bg-gray-900 dark:bg-black text-white pt-20 pb-10 border-t border-transparent dark:border-zinc-900'>
       <div className='max-w-7xl mx-auto px-4 sm:px-6 lg:px-8'>
         <div className='grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-16'>
           <div className='space-y-4'>
@@ -33,12 +34,18 @@ const Footer: React.FC = () => {
             </a>
 
             <p className='text-gray-400 text-sm leading-relaxed mt-4'>
-              {t.heroSubheadline}
+              ERPNext implementation and software development in Lahore, Pakistan.
             </p>
+            <div className='space-y-2'>
+              <a className='block' href='tel:+923329400079'>+92 332 9400079</a>
+              <a className='block' href='mailto:info@nexo4erp.com'>info@nexo4erp.com</a>
+              <WhatsAppButton />
+            </div>
             <div className='flex space-x-4 pt-4'>
               {SOCIALS.map((social) => (
                 <a
                   key={social.name}
+                  aria-label={social.name}
                   href={social.href}
                   target='_blank'
                   rel='noopener noreferrer'
@@ -66,6 +73,9 @@ const Footer: React.FC = () => {
                   ERPNext
                 </Link>
               </li>
+              <li><Link href='/services/odoo'>Odoo</Link></li>
+              <li><Link href='/services/websites-ecommerce'>Websites &amp; shops</Link></li>
+              <li><Link href='/services/integrations'>Integrations</Link></li>
               <li>
                 <Link
                   href='/services/business-solutions'
@@ -181,40 +191,37 @@ const Footer: React.FC = () => {
           </div>
 
           <div>
-            <h4 className='text-lg font-semibold mb-6'>{t.footerLegal}</h4>
+            <h4 className='text-lg font-semibold mb-6'>Compare To</h4>
             <ul className='space-y-3 text-gray-400 text-sm'>
-              <li>
-                <Link
-                  href='/privacy'
-                  className='hover:text-primary-400 transition-colors'
-                >
-                  Privacy Policy
-                </Link>
-              </li>
-              <li>
-                <Link
-                  href='/terms'
-                  className='hover:text-primary-400 transition-colors'
-                >
-                  Terms of Service
-                </Link>
-              </li>
-              <li>
-                <Link
-                  href='/cookie-policy'
-                  className='hover:text-primary-400 transition-colors'
-                >
-                  Cookie Policy
-                </Link>
-              </li>
+              {/* Comparisons will be added here */}
             </ul>
           </div>
         </div>
 
-        <div className='border-t border-gray-800 dark:border-zinc-900 pt-8 flex flex-col md:flex-row justify-between items-center text-sm text-gray-500'>
+        <div className='border-t border-gray-800 dark:border-zinc-900 pt-8 flex flex-col md:flex-row justify-between items-center text-sm text-gray-500 gap-4'>
           <p dir='ltr'>
             &copy; {new Date().getFullYear()} NEXO 4 ERP. All rights reserved.
           </p>
+          <div className='flex flex-wrap items-center gap-6'>
+            <Link
+              href='/privacy'
+              className='hover:text-primary-400 transition-colors'
+            >
+              Privacy Policy
+            </Link>
+            <Link
+              href='/terms'
+              className='hover:text-primary-400 transition-colors'
+            >
+              Terms of Service
+            </Link>
+            <Link
+              href='/cookie-policy'
+              className='hover:text-primary-400 transition-colors'
+            >
+              Cookie Policy
+            </Link>
+          </div>
         </div>
       </div>
     </footer>

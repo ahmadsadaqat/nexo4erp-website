@@ -1,202 +1,183 @@
-import { INDUSTRIES } from '@/lib/constants'
 import Image from 'next/image'
 import Link from 'next/link'
-import { ArrowLeft, ChevronRight } from 'lucide-react'
-import JsonLd from '@/components/JsonLd'
 import { notFound } from 'next/navigation'
+import { ArrowRight, Check } from 'lucide-react'
+import JsonLd from '@/components/JsonLd'
+import { INDUSTRIES } from '@/lib/constants'
+import type { Industry } from '@/lib/types'
+import { industries } from '../catalog'
+import contact from '../../services/services.module.css'
+import IndustrySequence from './IndustrySequence'
+import styles from './industry.module.css'
 
 export function generateStaticParams() {
-  return INDUSTRIES.map((industry) => ({ id: industry.id }))
+  return industries.map(({ id }) => ({ id }))
 }
 
-export default async function IndustryDetailPage({
-  params,
-}: {
-  params: Promise<{ id: string }>
-}) {
-  const resolvedParams = await params
-  const industry = INDUSTRIES.find((ind) => ind.id === resolvedParams.id)
+const stories: Record<string, [string, string]> = {
+  manufacturing: [
+    'Before a production run, planners need to know which materials are available, which machines are free and when the order can ship.',
+    'ERPNext links the bill of materials to each work order. As the floor records material use and quality checks, your team can compare actual costs with the original estimate.',
+  ],
+  retail: [
+    'A customer wants the last item in a different branch. The cashier needs to see whether it’s still available before promising a pickup.',
+    'Each sale updates stock and accounts together. Managers can check sales by outlet, plan transfers and reconcile the day’s receipts against the ledger.',
+  ],
+  healthcare: [
+    'A visit can involve several departments. Reception, the pharmacy and accounts each need a different part of the same record.',
+    'ERPNext connects appointments, prescriptions and invoices. The pharmacy can follow stock as it moves, while the billing team checks which services the patient received.',
+  ],
+  education: [
+    'When a student changes courses, the registrar, teaching staff and accounts office all need the updated enrolment.',
+    'Keep course assignments, fees and payments alongside the student record. Staff can check balances and match collections to the ledger without comparing separate spreadsheets.',
+  ],
+  logistics: [
+    'Dispatchers need to know which vehicle can take the next load. The billing team needs to know which deliveries are complete.',
+    'Connect trip schedules with fleet records, maintenance and customer accounts. Your team can follow a shipment through delivery and review the costs behind each trip.',
+  ],
+  'oil-gas': [
+    'A maintenance crew needs the right parts on site before a scheduled shutdown. A stock balance across all locations only tells part of the story.',
+    'Track equipment by location and check parts against the maintenance plan. Link inspection results and service costs to the asset so the next shift has its history.',
+  ],
+  trading: [
+    'Before confirming a price, a sales rep needs to see the latest purchase cost, stock on hand and quantities already promised to other customers.',
+    'Connect supplier orders to warehouse receipts and sales. Your team can check availability before quoting and follow the margin through delivery and invoicing.',
+  ],
+  construction: [
+    'A delivery to one site, a crew shared across two jobs and a rented machine all affect the cost of a project.',
+    'Assign purchases, labour and equipment to the right project. Site managers and accounts teams can compare actual spending with the budget at each milestone.',
+  ],
+  'financial-services': [
+    'When a customer asks about a payment, the service team needs to see the same transaction that accounts will reconcile at month end.',
+    'Connect client records, loan activity and the general ledger. Your team can trace transactions back to their source and review outstanding balances before preparing reports.',
+  ],
+}
 
-  if (!industry) notFound()
+function SolutionOverview({ industry, name, image }: { industry: Industry; name: string; image: string }) {
+  return (
+    <article className={styles.overview}>
+      <header>
+        <Image src="/nexoerp-black.svg" alt="NEXO 4 ERP" width={108} height={27} />
+        <span>Solution overview</span>
+      </header>
+      <div className={styles.banner}>
+        <Image src={image} fill alt="" sizes="(max-width: 760px) 88vw, 50vw" />
+        <h2>{name}</h2>
+      </div>
+      <section id="modules">
+        <h3>Core modules</h3>
+        <ul data-nx-list="" className={styles.modules}>
+          {industry.coreModules.map(({ name, description, icon: Icon }) => (
+            <li key={name}>
+              <Icon size={20} strokeWidth={1.6} aria-hidden />
+              <div><h4>{name}</h4><p>{description}</p></div>
+            </li>
+          ))}
+        </ul>
+      </section>
+      {industry.addOns.length > 0 && (
+        <section>
+          <h3>Optional add-ons</h3>
+          {industry.addOns.map(({ name, description }) => (
+            <div data-nx-enter="" className={styles.line} key={name}><h4>{name}</h4><p>{description}</p></div>
+          ))}
+        </section>
+      )}
+      <section>
+        <h3>Common challenges</h3>
+        {industry.painPoints.map(({ problem, result }) => (
+          <div data-nx-enter="" className={styles.line} key={problem}><h4>{problem}</h4><p>{result}</p></div>
+        ))}
+      </section>
+      <section>
+        <h3>Available packages</h3>
+        <div data-nx-list="" className={styles.packages}>
+          {industry.packages.map(({ name, price, features }) => (
+            <div key={name}>
+              <p>{price}</p>
+              <h4>{name}</h4>
+              <ul>
+                {features.map(feature => <li key={feature}><Check size={15} aria-hidden />{feature}</li>)}
+              </ul>
+            </div>
+          ))}
+        </div>
+      </section>
+    </article>
+  )
+}
+
+export default async function IndustryDetailPage({ params }: { params: Promise<{ id: string }> }) {
+  const { id } = await params
+  const index = industries.findIndex(item => item.id === id)
+  if (index === -1) notFound()
+
+  const industry = INDUSTRIES[index]
+  const { image, name, caption, modules } = industries[index]
+  const next = industries[(index + 1) % industries.length]
+  const paragraphs = stories[id] ?? [industry.heroSubheadline, industry.solvesDescription]
+  const editions = industry.packages.map(pkg => pkg.name.split(' Edition ').pop()).join(' · ')
 
   return (
-    <main className='relative z-10'>
-      {/* Hero */}
-      <section className='relative pt-32 pb-20 lg:pt-40 lg:pb-32 overflow-hidden'>
-        <div className='absolute inset-0 z-0'>
-          <Image
-            src={industry.bgImage}
-            alt={industry.name}
-            fill
-            sizes='100vw'
-            priority
-            className='object-cover opacity-20'
-          />
-          <div className='absolute inset-0 bg-gradient-to-b from-gray-900/80 to-gray-900/95 dark:from-black/80 dark:to-black/95' />
-        </div>
-        <div className='max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10'>
-          <JsonLd
-            data={{
-              '@context': 'https://schema.org',
-              '@type': 'BreadcrumbList',
-              itemListElement: [
-                {
-                  '@type': 'ListItem',
-                  position: 1,
-                  name: 'Home',
-                  item: 'https://www.nexo4erp.com',
-                },
-                {
-                  '@type': 'ListItem',
-                  position: 2,
-                  name: 'Industries',
-                  item: 'https://www.nexo4erp.com/industries',
-                },
-                {
-                  '@type': 'ListItem',
-                  position: 3,
-                  name: industry.name,
-                  item: `https://www.nexo4erp.com/industries/${industry.id}`,
-                },
-              ],
-            }}
-          />
-          <Link
-            href='/#industries'
-            className='inline-flex items-center text-primary-400 hover:text-primary-300 mb-8 text-sm font-semibold'
-          >
-            <ArrowLeft className='w-4 h-4 mr-2' /> Back to Home
-          </Link>
-          <div className='flex items-center gap-3 mb-4'>
-            <industry.icon className='w-8 h-8 text-primary-400' />
-            <span className='text-primary-400 font-semibold uppercase tracking-wider text-sm'>
-              {industry.name}
-            </span>
+    <main className={`nx-directory ${styles.page}`}>
+      <JsonLd data={{
+        '@context': 'https://schema.org',
+        '@type': 'BreadcrumbList',
+        itemListElement: [
+          { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.nexo4erp.com' },
+          { '@type': 'ListItem', position: 2, name: 'Industries', item: 'https://www.nexo4erp.com/industries' },
+          { '@type': 'ListItem', position: 3, name: industry.name, item: `https://www.nexo4erp.com/industries/${id}` },
+        ],
+      }} />
+      <IndustrySequence
+        key={id}
+        hero={<>
+          <div className={styles.copy}>
+            <div>
+              <Link href="/industries" className="nx-label">Industries</Link>
+              <h1>ERP for <span>{name}</span></h1>
+            </div>
+            <dl>
+              <div><dt>Platform</dt><dd>ERPNext</dd></div>
+              <div><dt>Core modules</dt><dd>{modules.length}</dd></div>
+              <div><dt>Editions</dt><dd>{editions}</dd></div>
+              <div><dt>Add-ons</dt><dd>{industry.addOns.length}</dd></div>
+            </dl>
           </div>
-          <h1 className='text-4xl md:text-6xl font-bold text-white mb-6'>
-            {industry.heroHeadline}
-          </h1>
-          <p className='text-xl text-gray-300 max-w-3xl'>
-            {industry.heroSubheadline}
-          </p>
-        </div>
-      </section>
-
-      {/* Pain Points */}
-      <section className='py-20 bg-white dark:bg-zinc-900'>
-        <div className='max-w-7xl mx-auto px-4 sm:px-6 lg:px-8'>
-          <h2 className='text-3xl font-bold text-gray-900 dark:text-white mb-12 text-center'>
-            Common Challenges
-          </h2>
-          <div className='grid grid-cols-1 md:grid-cols-2 gap-8'>
-            {industry.painPoints.map((point, index) => (
-              <div
-                key={index}
-                className='bg-gray-50 dark:bg-zinc-800 rounded-2xl p-6 border border-gray-100 dark:border-zinc-700'
-              >
-                <h3 className='text-lg font-bold text-gray-900 dark:text-white mb-2'>
-                  {point.problem}
-                </h3>
-                <p className='text-gray-600 dark:text-gray-400'>
-                  {point.result}
-                </p>
-              </div>
-            ))}
+          <div className={styles.photo}>
+            <Image src={image} alt="" fill sizes="(max-width: 760px) 96vw, 55vw" preload />
           </div>
-        </div>
-      </section>
-
-      {/* How NEXO 4 ERP Solves */}
-      <section className='py-20 bg-gray-50 dark:bg-black'>
-        <div className='max-w-7xl mx-auto px-4 sm:px-6 lg:px-8'>
-          <h2 className='text-3xl font-bold text-gray-900 dark:text-white mb-8'>
-            How NEXO 4 ERP Solves This
-          </h2>
-          <p className='text-lg text-gray-600 dark:text-gray-400 max-w-4xl mb-12'>
-            {industry.solvesDescription}
-          </p>
-
-          <h3 className='text-2xl font-bold text-gray-900 dark:text-white mb-8'>
-            Core Modules
-          </h3>
-          <div className='grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mb-16'>
-            {industry.coreModules.map((mod, index) => (
-              <div
-                key={index}
-                className='bg-white dark:bg-zinc-900 rounded-xl p-6 border border-gray-100 dark:border-zinc-800 shadow-sm'
-              >
-                <div className='flex items-center gap-3 mb-3'>
-                  <div className='w-10 h-10 rounded-lg bg-primary-100 dark:bg-primary-900/10 flex items-center justify-center text-primary-600 dark:text-primary-400'>
-                    <mod.icon className='w-5 h-5' />
-                  </div>
-                  <h4 className='font-bold text-gray-900 dark:text-white'>
-                    {mod.name}
-                  </h4>
-                </div>
-                <p className='text-sm text-gray-600 dark:text-gray-400'>
-                  {mod.description}
-                </p>
-              </div>
-            ))}
+        </>}
+        story={<>
+          <h2>{caption}</h2>
+          <div>
+            {paragraphs.map(paragraph => <p key={paragraph}>{paragraph}</p>)}
+            <Link className="nx-btn nx-black" href="/contact#contact-form">Book a demo <ArrowRight size={16} /></Link>
+            <ul>{modules.map(module => <li key={module}>{module}</li>)}</ul>
           </div>
+        </>}
+      >
+        <SolutionOverview industry={industry} image={image} name={name} />
+      </IndustrySequence>
 
-          {industry.addOns.length > 0 && (
-            <>
-              <h3 className='text-2xl font-bold text-gray-900 dark:text-white mb-8'>
-                Add-Ons
-              </h3>
-              <div className='grid grid-cols-1 md:grid-cols-3 gap-6 mb-16'>
-                {industry.addOns.map((addon, index) => (
-                  <div
-                    key={index}
-                    className='bg-white dark:bg-zinc-900 rounded-xl p-6 border border-gray-100 dark:border-zinc-800 shadow-sm'
-                  >
-                    <h4 className='font-bold text-gray-900 dark:text-white mb-2'>
-                      {addon.name}
-                    </h4>
-                    <p className='text-sm text-gray-600 dark:text-gray-400'>
-                      {addon.description}
-                    </p>
-                  </div>
-                ))}
-              </div>
-            </>
-          )}
+      <Link className={`nx-panel ${styles.next}`} href={`/industries/${next.id}`}>
+        <div>
+          <p className="nx-label">Next industry</p>
+          <h2>{next.name}</h2>
+          <span><ArrowRight size={21} /></span>
         </div>
-      </section>
-
-      {/* Packages */}
-      <section className='py-20 bg-white dark:bg-zinc-900'>
-        <div className='max-w-7xl mx-auto px-4 sm:px-6 lg:px-8'>
-          <h2 className='text-3xl font-bold text-gray-900 dark:text-white mb-12 text-center'>
-            Available Packages
-          </h2>
-          <div className='grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto'>
-            {industry.packages.map((pkg, index) => (
-              <div
-                key={index}
-                className='bg-gray-50 dark:bg-zinc-800 rounded-2xl p-8 border border-gray-100 dark:border-zinc-700'
-              >
-                <h3 className='text-xl font-bold text-gray-900 dark:text-white mb-2'>
-                  {pkg.name}
-                </h3>
-                <p className='text-primary-600 dark:text-primary-400 font-semibold text-sm mb-6'>
-                  {pkg.price}
-                </p>
-                <ul className='space-y-3'>
-                  {pkg.features.map((feature, i) => (
-                    <li
-                      key={i}
-                      className='flex items-center gap-2 text-gray-600 dark:text-gray-400 text-sm'
-                    >
-                      <ChevronRight className='w-4 h-4 text-primary-500 flex-shrink-0' />
-                      {feature}
-                    </li>
-                  ))}
-                </ul>
-              </div>
-            ))}
+        <div data-nx-enter="photo" className={styles.nextPhoto}>
+          <Image src={next.image} fill sizes="(max-width: 760px) 96vw, 42vw" alt="" />
+        </div>
+      </Link>
+      <section data-nx-scroll="" className={contact.outro}>
+        <div className={`nx-close nx-panel ${contact.contact}`}>
+          <div>
+            <h2>How does your<br />team work?<span>Show us.</span></h2>
+            <p>Bring a sample document or report. We’ll show you how your team could handle it in ERPNext.</p>
+            <Link className="nx-btn" href="/contact">Get in touch <ArrowRight size={17} /></Link>
           </div>
+          <Image src="/sculptures/6.webp" alt="" width={620} height={620} unoptimized />
         </div>
       </section>
     </main>

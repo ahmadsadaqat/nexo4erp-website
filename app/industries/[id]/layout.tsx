@@ -1,6 +1,6 @@
 import type { Metadata } from 'next'
 import type React from 'react'
-import { INDUSTRIES } from '@/lib/constants'
+import { industries } from '../catalog'
 
 export async function generateMetadata({
   params,
@@ -8,7 +8,7 @@ export async function generateMetadata({
   params: Promise<{ id: string }>
 }): Promise<Metadata> {
   const resolvedParams = await params;
-  const industry = INDUSTRIES.find((ind) => ind.id === resolvedParams.id)
+  const industry = industries.find((ind) => ind.id === resolvedParams.id)
 
   if (!industry) {
     return {
@@ -19,17 +19,17 @@ export async function generateMetadata({
 
   return {
     title: `${industry.name} ERP Solutions in Pakistan | NEXO 4 ERP`,
-    description: industry.description,
+    description: industry.caption,
     alternates: {
       canonical: `https://www.nexo4erp.com/industries/${industry.id}`,
     },
     openGraph: {
       siteName: 'NEXO 4 ERP',
       title: `${industry.name} ERP Solutions in Pakistan | NEXO 4 ERP`,
-      description: industry.description,
+      description: industry.caption,
       url: `https://www.nexo4erp.com/industries/${industry.id}`,
       type: 'article',
-      images: [industry.bgImage],
+      images: [industry.image],
     },
   }
 }

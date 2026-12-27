@@ -1,12 +1,13 @@
 'use client'
 
 import React from 'react'
+import { clientLogos as logos } from '@/lib/clientLogos'
 import Image from 'next/image'
 import { TRANSLATIONS } from '@/lib/constants'
 
 const ClientLogo = ({ src, alt }: { src: string; alt: string }) => (
   <div className='flex items-center px-8 md:px-12 transition duration-300 transform cursor-pointer hover:scale-110 hover:z-30 relative shrink-0'>
-    <img
+    <Image
       src={src}
       alt={alt}
       width={200}
@@ -20,22 +21,6 @@ const ClientLogo = ({ src, alt }: { src: string; alt: string }) => (
 
 const TrustedClients = () => {
   const t = TRANSLATIONS.en
-
-  const logos = [
-    { src: '/companies/Vital-petroleum.svg', alt: 'Vital petroleum' },
-    { src: '/companies/lalkhan-oil-mill.svg', alt: 'Lal Khan oil mill' },
-    {
-      src: '/companies/united-bakers-and-sweets.svg',
-      alt: 'United bakers and sweets',
-    },
-    { src: '/companies/saheeb-trading-company.svg', alt: 'Saheeb Trading' },
-    { src: '/companies/Senior-Circle.png', alt: 'Senior Circle' },
-    { src: '/companies/Water-Qo.png', alt: 'Water Qo' },
-    {
-      src: '/companies/Oncolink-pharmaceutical-distributor.png',
-      alt: 'Oncolink Pharmaceutical Distributor',
-    },
-  ]
 
   // Compliance Data
   const complianceLogos = [

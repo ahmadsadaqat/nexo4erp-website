@@ -1,6 +1,7 @@
 'use client'
 
 import Link from 'next/link'
+import Image from 'next/image'
 import { ArrowLeft, Check } from 'lucide-react'
 import { FEATURES, FEATURE_TABS } from '@/lib/constants'
 import { useState } from 'react'
@@ -12,7 +13,7 @@ export default function FeaturesPage() {
   return (
     <main className='relative z-10'>
       {/* Hero */}
-      <section className='pt-32 pb-16 lg:pt-40 lg:pb-20 relative overflow-hidden'>
+      <section className='nx-mast pt-32 pb-16 lg:pt-40 lg:pb-20 relative overflow-hidden'>
         <div className='absolute inset-0 pointer-events-none'>
           <div className='absolute top-0 left-1/2 -translate-x-1/2 w-[900px] h-[500px] bg-[radial-gradient(ellipse_at_top,_var(--tw-gradient-stops))] from-primary-500/15 via-transparent to-transparent' />
         </div>
@@ -127,7 +128,7 @@ export default function FeaturesPage() {
               </Link>
             </div>
             <div className='relative rounded-2xl overflow-hidden shadow-2xl'>
-              <img
+              <Image width={1000} height={640} sizes="(max-width: 1023px) 95vw, 50vw"
                 src={activeFeature.image}
                 alt={activeFeature.title}
                 className='w-full h-80 object-cover'

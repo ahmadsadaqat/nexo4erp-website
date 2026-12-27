@@ -56,7 +56,7 @@ const TestimonialsPage: React.FC<TestimonialsPageProps> = ({
                   </div>
 
                   <p className='text-xl font-medium text-gray-700 dark:text-gray-200 leading-relaxed mb-10'>
-                    "{testimonial.quote}"
+                    “{testimonial.quote}”
                   </p>
 
                   <div className='flex items-center gap-4 border-t border-gray-50 dark:border-zinc-800 pt-8 mt-auto'>
